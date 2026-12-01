@@ -21,7 +21,7 @@ python scripts/init_studio_db.py
 python scripts/import_google_flow_export.py "$env:USERPROFILE\Downloads\takeout-*.zip"
 ```
 
-If PowerShell does not expand the wildcard to one file, replace the path with the exact ZIP filename. Alternatively, extract the ZIP and pass the extracted Takeout folder path.
+Replace the example ZIP filename with the exact filename you downloaded. Alternatively, extract the ZIP and pass the extracted Takeout folder path.
 
 ## What the importer does
 
