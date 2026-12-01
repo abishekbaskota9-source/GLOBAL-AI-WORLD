@@ -1,4 +1,4 @@
-name: Build GLOBAL AI WORLD Episode 06
+name: Build GLOBAL AI WORLD Episode 06 — Real Footage
 
 on:
   push:
@@ -9,40 +9,38 @@ permissions:
   contents: read
 
 jobs:
-  render:
+  render-real-footage:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
       - name: Install FFmpeg and Devanagari fonts
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-core fonts-dejavu-core
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Install open-source rendering dependencies
-        run: python -m pip install --upgrade pip pillow edge-tts
-
-      - name: Generate Nepali narration, animated scenes and subtitles
+      - name: Install rendering dependencies
+        run: python -m pip install --upgrade pip pillow edge-tts requests
+      - name: Download real-world video footage from Wikimedia Commons
+        run: python scripts/fetch_commons_footage.py
+      - name: Render documentary with real footage, Nepali narration and subtitles
         env:
           TTS_VOICE: ne-NP-SagarNeural
-        run: python scripts/render_episode_06.py
-
-      - name: Validate MP4
+        run: python scripts/render_episode_06_real.py
+      - name: Validate real-footage MP4
         run: |
-          test -s GLOBAL-AI-WORLD-Episode-06.mp4
-          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 GLOBAL-AI-WORLD-Episode-06.mp4
-
-      - name: Upload finished video
+          test -s GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE.mp4
+          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE.mp4
+      - name: Upload real-footage documentary
         uses: actions/upload-artifact@v4
         with:
-          name: GLOBAL-AI-WORLD-Episode-06
-          path: GLOBAL-AI-WORLD-Episode-06.mp4
+          name: GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE
+          path: |
+            GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE.mp4
+            build/FOOTAGE_CREDITS.txt
           if-no-files-found: error
           retention-days: 14
