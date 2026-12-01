@@ -43,9 +43,12 @@ def is_cc0_or_pd(meta):
 def main():
  manifest=[]
  for idx,(slug,query) in enumerate(TOPICS,1):
-  params={"action":"query","format":"json","generator":"search","gsrsearch":f"filetype:video {query}","gsrnamespace":6,"gsrlimit":30,"prop":"imageinfo","iiprop":"url|extmetadata"}
-  data=requests.get(API,params=params,headers=HEADERS,timeout=40).json()
+  params={"action":"query","format":"json","generator":"search","gsrsearch":query,"gsrnamespace":6,"gsrlimit":50,"prop":"imageinfo","iiprop":"url|extmetadata|mime"}
+  resp=requests.get(API,params=params,headers=HEADERS,timeout=40)
+  resp.raise_for_status()
+  data=resp.json()
   pages=list(data.get("query",{}).get("pages",{}).values())
+  print(f"Commons search for {query!r}: {len(pages)} file pages returned", flush=True)
   chosen=[]
   for page in pages:
    info=(page.get("imageinfo") or [{}])[0]
@@ -53,6 +56,7 @@ def main():
    if not is_cc0_or_pd(meta): continue
    url=info.get("url","")
    if not url.lower().endswith((".mp4",".webm",".ogv",".ogg")): continue
+   if info.get("mime") and not info.get("mime","").startswith("video/"): continue
    title=page.get("title","")
    safe=re.sub(r"[^A-Za-z0-9_-]+","_",title)[:70]
    path=OUT/f"{idx:02d}_{len(chosen)+1}_{safe}{Path(url.split('?')[0]).suffix.lower()}"
@@ -71,7 +75,8 @@ def main():
       "license":val("LicenseShortName"),"license_url":val("LicenseUrl"),
       "usage_terms":val("UsageTerms")})
     if len(chosen)>=3: break
-   except Exception:
+   except Exception as exc:
+    print(f"Skipping {title}: {type(exc).__name__}: {exc}", flush=True)
     path.unlink(missing_ok=True)
   if not chosen:
    raise RuntimeError(f"No verified CC0/Public Domain moving footage found for scene '{query}'. Stopping rather than using unclear or copyrighted media.")
