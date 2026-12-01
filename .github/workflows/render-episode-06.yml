@@ -23,9 +23,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for i in $(seq -w 1 9); do
-            test -s "assets/scenes/scene_${i}.mp4" || {
-              echo "Missing assets/scenes/scene_${i}.mp4"
+          for i in $(seq 1 9); do
+            n=$(printf "%02d" "$i")
+            test -s "assets/scenes/scene_${n}.mp4" || {
+              echo "Missing assets/scenes/scene_${n}.mp4"
               exit 1
             }
           done
@@ -36,8 +37,9 @@ jobs:
         run: |
           set -euo pipefail
           : > scenes.txt
-          for i in $(seq -w 1 9); do
-            printf "file '%s'\n" "assets/scenes/scene_${i}.mp4" >> scenes.txt
+          for i in $(seq 1 9); do
+            n=$(printf "%02d" "$i")
+            printf "file '%s'\n" "assets/scenes/scene_${n}.mp4" >> scenes.txt
           done
 
       - name: Render vertical MP4
