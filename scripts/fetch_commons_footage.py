@@ -55,7 +55,7 @@ def main():
   for page in pages:
    info=(page.get("imageinfo") or [{}])[0]
    meta=info.get("extmetadata",{})
-   if not is_approved_license(meta): continue
+   if not is_cc0_or_pd(meta): continue
    url=info.get("url","")
    if not url.lower().endswith((".mp4",".webm",".ogv",".ogg")): continue
    if info.get("mime") and not info.get("mime","").startswith("video/"): continue
