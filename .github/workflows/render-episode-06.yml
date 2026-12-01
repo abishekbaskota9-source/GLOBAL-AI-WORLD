@@ -1,0 +1,53 @@
+name: Render Episode 06
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Validate production assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          for i in $(seq -w 1 9); do
+            test -s "assets/scenes/scene_${i}.mp4" || {
+              echo "Missing assets/scenes/scene_${i}.mp4"
+              exit 1
+            }
+          done
+          test -s assets/narration.wav || { echo "Missing assets/narration.wav"; exit 1; }
+          test -s assets/subtitles.srt || { echo "Missing assets/subtitles.srt"; exit 1; }
+
+      - name: Build ordered scene list
+        run: |
+          set -euo pipefail
+          : > scenes.txt
+          for i in $(seq -w 1 9); do
+            printf "file '%s'\n" "assets/scenes/scene_${i}.mp4" >> scenes.txt
+          done
+
+      - name: Render vertical MP4
+        run: |
+          ffmpeg -y             -f concat -safe 0 -i scenes.txt             -i assets/narration.wav             -vf "subtitles=assets/subtitles.srt:force_style='FontName=DejaVu Sans,FontSize=18,Outline=2,Shadow=1,Alignment=2,MarginV=120'"             -map 0:v:0 -map 1:a:0             -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p             -r 30 -c:a aac -b:a 192k             -shortest -movflags +faststart             GLOBAL-AI-WORLD-Episode-06.mp4
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GLOBAL-AI-WORLD-Episode-06
+          path: GLOBAL-AI-WORLD-Episode-06.mp4
+          if-no-files-found: error
+          retention-days: 14
