@@ -1,4 +1,4 @@
-name: Build GLOBAL AI WORLD Episode 06 — Real Footage
+name: Build GLOBAL AI WORLD Episode 06 — CC0 Real Footage
 
 on:
   push:
@@ -23,24 +23,33 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install rendering dependencies
-        run: python -m pip install --upgrade pip pillow edge-tts requests
-      - name: Download real-world video footage from Wikimedia Commons
+      - name: Install open-source rendering and local TTS
+        run: python -m pip install --upgrade pip pillow requests piper-tts
+      - name: Download CC0 Nepali male Piper voice
+        run: |
+          mkdir -p build/voice
+          BASE="https://huggingface.co/rhasspy/piper-voices/resolve/main/ne/ne_NP/chitwan/medium"
+          curl -fL "$BASE/ne_NP-chitwan-medium.onnx" -o build/voice/ne_NP-chitwan-medium.onnx
+          curl -fL "$BASE/ne_NP-chitwan-medium.onnx.json" -o build/voice/ne_NP-chitwan-medium.onnx.json
+          test -s build/voice/ne_NP-chitwan-medium.onnx
+          test -s build/voice/ne_NP-chitwan-medium.onnx.json
+      - name: Download only verified CC0 or Public Domain moving footage
         run: python scripts/fetch_commons_footage.py
-      - name: Render documentary with real footage, Nepali narration and subtitles
-        env:
-          TTS_VOICE: ne-NP-SagarNeural
+      - name: Render real footage with local Nepali voice and subtitles
         run: python scripts/render_episode_06_real.py
-      - name: Validate real-footage MP4
+      - name: Validate documentary and license records
         run: |
           test -s GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE.mp4
+          test -s build/FOOTAGE_CREDITS.txt
+          test -s build/VOICE_CREDITS.txt
           ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE.mp4
-      - name: Upload real-footage documentary
+      - name: Upload finished documentary and credits
         uses: actions/upload-artifact@v4
         with:
-          name: GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE
+          name: GLOBAL-AI-WORLD-Episode-06-CC0-REAL-FOOTAGE
           path: |
             GLOBAL-AI-WORLD-Episode-06-REAL-FOOTAGE.mp4
             build/FOOTAGE_CREDITS.txt
+            build/VOICE_CREDITS.txt
           if-no-files-found: error
           retention-days: 14
