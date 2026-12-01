@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch real moving-image footage from Wikimedia Commons; accept CC0/public-domain only."""
+"""Fetch real moving-image footage from Wikimedia Commons; accept CC0, public-domain, CC BY and CC BY-SA."""
 import json, re, subprocess, time
 from pathlib import Path
 import requests
@@ -32,10 +32,12 @@ def is_cc0_or_pd(meta):
  terms=clean(meta.get("UsageTerms",{}).get("value","")).lower()
  restrictions=clean(meta.get("Restrictions",{}).get("value","")).lower()
  copyrighted=clean(meta.get("Copyrighted",{}).get("value","")).lower()
- # Deliberately exclude CC BY, CC BY-SA and any unclear/unknown license.
+ # Accept CC0, Public Domain, CC BY and CC BY-SA; reject unclear licenses.
  allowed=("cc0" in short or "cc zero" in short or
           "public domain" in short or short.startswith("pd-") or
-          "public domain" in terms or "cc0" in terms)
+          "cc by" in short or "cc-by" in short or
+          "public domain" in terms or "cc0" in terms or
+          "attribution" in terms)
  if not allowed: return False
  if "not free" in restrictions or "non-commercial" in restrictions: return False
  if copyrighted in ("yes","true","1"): return False
@@ -53,7 +55,7 @@ def main():
   for page in pages:
    info=(page.get("imageinfo") or [{}])[0]
    meta=info.get("extmetadata",{})
-   if not is_cc0_or_pd(meta): continue
+   if not is_approved_license(meta): continue
    url=info.get("url","")
    if not url.lower().endswith((".mp4",".webm",".ogv",".ogg")): continue
    if info.get("mime") and not info.get("mime","").startswith("video/"): continue
@@ -79,12 +81,12 @@ def main():
     print(f"Skipping {title}: {type(exc).__name__}: {exc}", flush=True)
     path.unlink(missing_ok=True)
   if not chosen:
-   raise RuntimeError(f"No verified CC0/Public Domain moving footage found for scene '{query}'. Stopping rather than using unclear or copyrighted media.")
+   raise RuntimeError(f"No verified CC0/Public Domain/CC BY/CC BY-SA moving footage found for scene '{query}'. Stopping rather than using unclear or copyrighted media.")
   manifest.extend(chosen)
   print(f"{slug}: {len(chosen)} verified CC0/Public Domain real video clip(s)")
   time.sleep(1)
  (ROOT/"build"/"footage_credits.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8")
- lines=["GLOBAL AI WORLD — EPISODE 06 FOOTAGE CREDITS","Only Wikimedia Commons files marked CC0 or Public Domain were accepted.",""]
+ lines=["GLOBAL AI WORLD — EPISODE 06 FOOTAGE CREDITS","Only Wikimedia Commons files marked CC0, Public Domain, CC BY or CC BY-SA were accepted. Attribution and license links are listed per clip.",""]
  for x in manifest:
   lines += [f"Title: {x['title']}",f"Creator: {x['artist']}",f"License: {x['license']}",f"License terms: {x['usage_terms']}",f"License URL: {x['license_url']}",f"Source: {x['source']}",""]
  (ROOT/"build"/"FOOTAGE_CREDITS.txt").write_text("\n".join(lines),encoding="utf-8")
