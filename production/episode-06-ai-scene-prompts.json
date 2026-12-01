@@ -1,0 +1,47 @@
+{
+  "brand": "GLOBAL AI WORLD",
+  "episode": 6,
+  "format": "vertical 9:16",
+  "resolution": "720x1280",
+  "fps": 24,
+  "clip_seconds": 6,
+  "style": "photorealistic documentary footage, natural human motion, physically plausible movement, cinematic camera movement, no text, no logos, no watermarks",
+  "scenes": [
+    {
+      "id": "01_hook",
+      "prompt": "Photorealistic cinematic documentary shot of a modern professional working at a desk while several AI-powered digital interfaces glow softly on transparent monitors, the person actively typing and interacting, subtle camera push-in, realistic office lighting, natural movement, vertical composition."
+    },
+    {
+      "id": "02_agents",
+      "prompt": "Photorealistic documentary footage of a diverse software operations team collaborating in a modern office, one person reviewing an AI workflow dashboard while colleagues discuss tasks, natural gestures, slow lateral camera move, vertical composition."
+    },
+    {
+      "id": "03_industry",
+      "prompt": "Photorealistic industrial documentary footage inside a modern factory where robotic arms assemble products while human technicians monitor the production line, moving machinery, realistic safety environment, smooth tracking camera, vertical composition."
+    },
+    {
+      "id": "04_datacenter",
+      "prompt": "Photorealistic cinematic footage moving through a large modern data center aisle, server rack status lights blinking, cooling airflow visible subtly, slow forward dolly shot, realistic details, vertical composition."
+    },
+    {
+      "id": "05_energy",
+      "prompt": "Photorealistic documentary footage of a large data center cooling plant and nearby renewable energy infrastructure, industrial fans rotating, technicians inspecting equipment, slow cinematic pan, vertical composition."
+    },
+    {
+      "id": "06_safety",
+      "prompt": "Photorealistic documentary footage of cybersecurity analysts monitoring a security operations center with large screens showing abstract network activity, analysts actively discussing and typing, slow camera movement, no readable text, vertical composition."
+    },
+    {
+      "id": "07_workflow",
+      "prompt": "Photorealistic documentary footage of a small business owner using a laptop to manage customer inquiries and orders in a bright modern shop, hands moving naturally, customer interaction in background, gentle camera push-in, vertical composition."
+    },
+    {
+      "id": "08_skills",
+      "prompt": "Photorealistic documentary footage of university students learning practical AI and computer skills in a modern classroom, instructor helping a student at a workstation, natural human movement, slow tracking shot, vertical composition."
+    },
+    {
+      "id": "09_closing",
+      "prompt": "Photorealistic cinematic night footage of a modern city skyline with traffic light trails and illuminated office towers, gentle camera rise, atmospheric but realistic, vertical composition."
+    }
+  ]
+}
