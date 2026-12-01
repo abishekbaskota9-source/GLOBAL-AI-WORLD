@@ -43,7 +43,7 @@ def is_cc0_or_pd(meta):
 def main():
  manifest=[]
  for idx,(slug,query) in enumerate(TOPICS,1):
-  params={"action":"query","format":"json","generator":"search","gsrsearch":query,"gsrnamespace":6,"gsrlimit":50,"prop":"imageinfo","iiprop":"url|extmetadata|mime"}
+  params={"action":"query","format":"json","generator":"search","gsrsearch":("filemime:video " + query),"gsrnamespace":6,"gsrlimit":100,"prop":"imageinfo","iiprop":"url|extmetadata|mime"}
   resp=requests.get(API,params=params,headers=HEADERS,timeout=40)
   resp.raise_for_status()
   data=resp.json()
