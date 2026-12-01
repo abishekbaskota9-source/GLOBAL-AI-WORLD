@@ -1,0 +1,6 @@
+claim_id,claim_or_topic,source_url,source_publisher,publication_date,access_date,verification_status,notes
+S01,AI agent capabilities,,,,,PENDING,Use official product documentation or technical paper
+S02,Enterprise AI adoption example,,,,,PENDING,Use company primary source and clearly scope the claim
+S03,AI compute infrastructure,,,,,PENDING,Use chipmaker or data-centre technical source
+S04,Data-centre energy and efficiency,,,,,PENDING,Use IEA or government energy source
+S05,AI governance and privacy,,,,,PENDING,Use regulator or official policy documentation
