@@ -1,0 +1,129 @@
+{
+  "brand": "GLOBAL AI WORLD",
+  "tagline": "UNDERSTAND AI. USE AI. BUILD THE FUTURE.",
+  "production_date": "2026-12-02",
+  "duration_seconds": 300,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "Nepali male synthetic voice — Piper ne_NP-chitwan-medium (offline)",
+  "visual_style": "dark navy, electric blue, purple, restrained gold; original animated graphics",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 15,
+      "title": "आजको Global AI Briefing",
+      "kicker": "२ डिसेम्बर २०२६",
+      "narration": "नमस्कार। यो हो GLOBAL AI WORLD। आज हामी विश्व AI क्षेत्रमा भएका नयाँ मोडेल, चिप, सुरक्षा र व्यवसायिक प्रयोगका महत्त्वपूर्ण विकास बुझ्नेछौँ। तथ्य र विश्लेषणलाई छुट्टाछुट्टै राखौँ।",
+      "visual": "brand"
+    },
+    {
+      "start": 15,
+      "duration": 40,
+      "title": "Amazon: Ergo र Trainium3SR",
+      "kicker": "Reuters • 1 Dec 2026",
+      "narration": "डिसेम्बर एकमा Amazon ले Ergo नामको open-weight AI model र Trainium3SR inference chip सार्वजनिक गरेको Reuters ले रिपोर्ट गरेको छ। कम्पनीका अनुसार Ergo agentic coding र professional work का लागि डिजाइन गरिएको छ। Trainium3SR ले on-chip memory बढाएर मोडेललाई processor समूहमा राख्न सजिलो बनाउने लक्ष्य राख्छ। Reuters को रिपोर्टमा Trainium3 मा प्रति सेकेन्ड चार सयभन्दा बढी output tokens को दाबी पनि उल्लेख छ। यो कम्पनीसम्बन्धी दाबी हो, स्वतन्त्र benchmark को विकल्प होइन। मुख्य कुरा, AI प्रतिस्पर्धा अब मोडेल मात्र होइन, inference लागत र आफ्नै chip infrastructure मा पनि केन्द्रित छ।",
+      "visual": "headline"
+    },
+    {
+      "start": 55,
+      "duration": 40,
+      "title": "Google Gemini 4: Hydrogen र Neon",
+      "kicker": "Google • 12 & 18 Nov 2026",
+      "narration": "Google ले नोभेम्बर बाह्रमा Gemini 4 Hydrogen सार्वजनिक गर्दै speed र everyday agentic workflow मा जोड दिएको छ। नोभेम्बर अठारमा आएको Gemini 4 Neon लाई complex software engineering, knowledge work र science workflow का लागि प्रस्तुत गरिएको छ। यी Google का आफ्नै product announcements हुन्। Model card र product documentation ले intended use, limitations र safety सम्बन्धी जानकारी दिन्छन्। प्रयोगकर्ताले नाम वा benchmark मात्र हेरेर मोडेल छान्नु हुँदैन। आफ्नो काममा accuracy, speed, privacy, cost र human review कति आवश्यक छ भन्ने आधारमा तुलना गर्नुपर्छ।",
+      "visual": "models"
+    },
+    {
+      "start": 95,
+      "duration": 45,
+      "title": "AI workflow: prompt बाट कामसम्म",
+      "kicker": "Practical tutorial",
+      "narration": "अब एउटा व्यावहारिक workflow हेरौँ। पहिलो, स्पष्ट लक्ष्य लेख्नुहोस्: ग्राहकको inquiry लाई sales, support वा general question मा वर्गीकरण गर्ने। दोस्रो, आवश्यक field मात्र निकाल्नुहोस्। तेस्रो, AI लाई उपलब्ध जानकारीका आधारमा जवाफको draft बनाउन भन्नुहोस्, तर नपुगेको तथ्य अनुमान नगर्न निर्देशन दिनुहोस्। चौथो, कर्मचारीले draft जाँचेर approve गरेपछि मात्र ग्राहकलाई पठाउनुहोस्। पाँचौँ, स्वीकृत विवरण CRM मा राखेर follow up task बनाउनुहोस्। यसरी AI ले दोहोरिने काम घटाउँछ, तर निर्णय र बाहिरी communication मा मानव नियन्त्रण रहन्छ।",
+      "visual": "workflow"
+    },
+    {
+      "start": 140,
+      "duration": 35,
+      "title": "सानो व्यवसायमा AI Automation",
+      "kicker": "From inquiry to CRM",
+      "narration": "सानो व्यवसायले पनि AI automation बाट फाइदा लिन सक्छ। वेबसाइट वा WhatsApp बाट आएको inquiry एउटै inbox मा संकलन गर्नुहोस्। AI ले विषय र प्राथमिकता छुट्याओस्, जवाफको मस्यौदा बनाओस् र आवश्यक विवरण छुटेको छ भने कर्मचारीलाई देखाओस्। मानिसले स्वीकृत गरेपछि मात्र उत्तर पठाउनुहोस्। सुरुमा एउटा workflow छान्नुहोस् र पहिले तथा पछि लागेको समय, response quality र गल्तीको संख्या मापन गर्नुहोस्। automation सफल भयो कि भएन भन्ने कुरा देखिने परिणामबाट प्रमाणित हुनुपर्छ।",
+      "visual": "business"
+    },
+    {
+      "start": 175,
+      "duration": 45,
+      "title": "AI Economy: NVIDIA को Q3 FY2027",
+      "kicker": "NVIDIA • 17 Nov 2026 • USD",
+      "narration": "AI अर्थतन्त्रको आकार बुझ्न NVIDIA को आधिकारिक वित्तीय नतिजा हेरौँ। नोभेम्बर सत्रमा सार्वजनिक गरिएको Q3 fiscal 2027 नतिजाअनुसार कम्पनीको कुल आम्दानी 115.8 अर्ब अमेरिकी डलर थियो, जुन अघिल्लो वर्षको सोही अवधिभन्दा 103 प्रतिशत बढी हो। Data Center आम्दानी 107.6 अर्ब डलर थियो, 110 प्रतिशत वार्षिक वृद्धि। यी कम्पनीले प्रकाशित गरेका quarterly revenue figures हुन्, शेयर मूल्य वा भविष्यको नाफाको ग्यारेन्टी होइनन्। कम्पनीले अर्को quarter का लागि 130 अर्ब डलर plus-minus तीन प्रतिशत revenue outlook दिएको छ। AI infrastructure मा माग बलियो देखिए पनि valuation, supply, competition र energy cost जस्ता जोखिम छुट्टै मूल्यांकन गर्नुपर्छ।",
+      "visual": "chart",
+      "metrics": [
+        {
+          "label": "Total revenue",
+          "value": 115.8,
+          "unit": "USD bn"
+        },
+        {
+          "label": "Data Center",
+          "value": 107.6,
+          "unit": "USD bn"
+        }
+      ]
+    },
+    {
+      "start": 220,
+      "duration": 40,
+      "title": "AI Safety: विकाससँगै सुरक्षा",
+      "kicker": "AP • 1 Dec 2026",
+      "narration": "AI सुरक्षा पनि प्रतिस्पर्धाको केन्द्रमा छ। Associated Press को डिसेम्बर एकको रिपोर्टअनुसार Anthropic ले आफ्नो पछिल्लो model को pretraining नोभेम्बरबाट जनवरीसम्म सार्ने निर्णय गरेको छ, कम्तीमा छ हप्ताको ढिलाइ। रिपोर्टले security र human values सँग alignment सुधार्ने उद्देश्य उल्लेख गर्छ। यसलाई कुनै आक्रमण भएको प्रमाणका रूपमा बुझ्नु हुँदैन। संस्थाले AI प्रयोग गर्दा sensitive data को पहुँच सीमित गर्नुपर्छ, logs राख्नुपर्छ, outputs verify गर्नुपर्छ र महत्त्वपूर्ण निर्णयमा मानव समीक्षा कायम गर्नुपर्छ। शक्तिशाली प्रणालीसँगै स्पष्ट जिम्मेवारी पनि आवश्यक हुन्छ।",
+      "visual": "safety"
+    },
+    {
+      "start": 260,
+      "duration": 25,
+      "title": "आजका पाँच मुख्य निष्कर्ष",
+      "kicker": "Understand • Use • Build",
+      "narration": "पहिलो, AI मोडेलसँगै inference chip र infrastructure पनि महत्त्वपूर्ण छन्। दोस्रो, नयाँ मोडेललाई आफ्नो काममा परीक्षण गरेर मात्र छान्नुहोस्। तेस्रो, automation लाई सानो र मापनयोग्य प्रक्रियाबाट सुरु गर्नुहोस्। चौथो, वित्तीय तथ्यमा reporting period र स्रोत जाँच्नुहोस्। पाँचौँ, सुरक्षा र मानव स्वीकृतिलाई workflow मै राख्नुहोस्।",
+      "visual": "takeaways"
+    },
+    {
+      "start": 285,
+      "duration": 15,
+      "title": "AI बुझौँ, भविष्य निर्माण गरौँ",
+      "kicker": "GLOBAL AI WORLD",
+      "narration": "यो थियो आजको GLOBAL AI WORLD। AI बुझौँ, AI प्रयोग गरौँ, भविष्य निर्माण गरौँ। UNDERSTAND AI. USE AI. BUILD THE FUTURE.",
+      "visual": "outro"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Reuters",
+      "date": "2026-12-01",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "claim": "Amazon Ergo open-weight model and Trainium3SR inference chip; speed figure is reported as a company claim."
+    },
+    {
+      "publisher": "Google",
+      "date": "2026-11-12",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/",
+      "claim": "Gemini 4 Hydrogen announcement and stated focus."
+    },
+    {
+      "publisher": "Google",
+      "date": "2026-11-18",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "claim": "Gemini 4 Neon announcement and stated focus."
+    },
+    {
+      "publisher": "NVIDIA",
+      "date": "2026-11-17",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/",
+      "claim": "Q3 FY2027 total and Data Center revenue; company outlook."
+    },
+    {
+      "publisher": "Associated Press",
+      "date": "2026-12-01",
+      "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "claim": "Anthropic training delay reported as a safety/security decision."
+    }
+  ]
+}
