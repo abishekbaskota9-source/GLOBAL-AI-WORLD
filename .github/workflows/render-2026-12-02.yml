@@ -36,7 +36,7 @@ jobs:
         with:
           name: GLOBAL-AI-WORLD-2026-12-02-CINEMATIC
           path: |
-            GLOBAL-AI-WORLD-2026-12-02.mp4
+            GLOBAL-AI-WORLD-2026-12-02-CINEMATIC.mp4
             build/subtitles.srt
             build/source-ledger.csv
           if-no-files-found: error
