@@ -149,7 +149,7 @@ def main():
         audio_list.append(adjusted)
         frames = int(target*FPS)
         clip = BUILD/f"video_{i:02d}.mp4"
-        vf = f"scale=1188:2112,zoompan=z='min(zoom+0.00018,1.055)':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS},format=yuv420p"
+        vf = f"scale=1188:2112,zoompan=z='min(zoom+0.00018,1.055)':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS},eq=contrast=1.10:saturation=1.12:brightness=-0.018,vignette=PI/5,format=yuv420p"
         run(["ffmpeg","-y","-loop","1","-i",str(card),"-t",str(target),"-vf",vf,"-an",
              "-c:v","libx264","-preset","veryfast","-crf","22","-r",str(FPS),str(clip)])
         video_list.append(clip)
@@ -180,7 +180,7 @@ def main():
         "publisher,publication_date,url,claim\n"+
         "".join(f'"{s["publisher"]}",{s["date"]},{s["url"]},"{s["claim"].replace(chr(34), chr(39))}"\n' for s in CFG["sources"]),
         encoding="utf-8")
-    print(f"SUCCESS: {final} | {actual:.2f}s | 1080x1920 | 30fps | Nepali Piper voice | subtitles burned in")
+    print(f"SUCCESS: {final} | {actual:.2f}s | 1080x1920 | 30fps | Nepali Sagar Neural professor-style voice | cinematic color grade | subtitles burned in")
 
 if __name__ == "__main__":
     main()
