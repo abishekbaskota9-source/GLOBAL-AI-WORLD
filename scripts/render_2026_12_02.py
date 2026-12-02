@@ -8,8 +8,6 @@ ROOT = Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / "production/episode-2026-12-02.json").read_text(encoding="utf-8"))
 BUILD = ROOT / "build"
 ASSETS = BUILD / "assets"
-VOICE = BUILD / "voice/ne_NP-chitwan-medium.onnx"
-VOICE_CONFIG = BUILD / "voice/ne_NP-chitwan-medium.onnx.json"
 FONT = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"
 LATIN = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 W, H, FPS = 1080, 1920, 30
@@ -125,23 +123,28 @@ def make_srt(scene_entries):
 
 def main():
     BUILD.mkdir(exist_ok=True); ASSETS.mkdir(parents=True,exist_ok=True)
-    if not VOICE.exists() or not VOICE_CONFIG.exists(): raise FileNotFoundError("Piper Nepali voice model missing")
     if not Path(FONT).exists(): raise FileNotFoundError("Noto Devanagari font missing")
     video_list, audio_list, subtitle_entries = [], [], []
     timeline = 0.0
     for i,scene in enumerate(CFG["scenes"],1):
         target = float(scene["duration"])
         card = draw_scene_card(i,scene)
-        raw = BUILD/f"voice_{i:02d}.wav"
-        # Piper reads UTF-8 text from stdin and writes a local WAV file.
-        subprocess.run(["piper","--model",str(VOICE),"--config",str(VOICE_CONFIG),"--output_file",str(raw)],
-                       input=scene["narration"],text=True,check=True,stdout=subprocess.DEVNULL)
+        raw = BUILD/f"voice_{i:02d}.mp3"
+        # Free Microsoft Edge Neural TTS: Nepali male voice, measured lecturer/news-documentary delivery.
+        subprocess.run(["edge-tts","--voice","ne-NP-SagarNeural","--rate=-8%","--pitch=-2Hz",
+                        "--text",scene["narration"],"--write-media",str(raw)],
+                       check=True,stdout=subprocess.DEVNULL)
         raw_dur = probe_seconds(raw)
-        speed = max(1.0, raw_dur/max(1.0,target-0.8))
-        if speed > 1.35:
+        speed = max(1.0, raw_dur/max(1.0,target-1.0))
+        if speed > 1.22:
             raise RuntimeError(f"Scene {i} narration too long ({raw_dur:.1f}s for {target}s); shorten narration.")
         adjusted = BUILD/f"audio_{i:02d}.wav"
-        run(["ffmpeg","-y","-i",str(raw),"-af",f"atempo={speed:.5f},apad=pad_dur={target},atrim=duration={target}",
+        audio_fx = (f"atempo={speed:.5f},apad=pad_dur={target},atrim=duration={target},"
+                    "highpass=f=75,lowpass=f=10000,equalizer=f=140:t=q:w=1:g=1.2,"
+                    "equalizer=f=2800:t=q:w=1:g=2.0,"
+                    "acompressor=threshold=-20dB:ratio=2:attack=18:release=220:makeup=2,"
+                    "loudnorm=I=-16:TP=-1.5:LRA=8,alimiter=limit=0.96")
+        run(["ffmpeg","-y","-i",str(raw),"-af",audio_fx,
              "-ar","48000","-ac","2","-c:a","pcm_s16le",str(adjusted)])
         audio_list.append(adjusted)
         frames = int(target*FPS)
@@ -166,8 +169,8 @@ def main():
     run(["ffmpeg","-y","-i",str(narration),"-i",str(music),"-filter_complex",
          "[0:a][1:a]amix=inputs=2:duration=first:weights='1 0.12',alimiter=limit=0.95[a]",
          "-map","[a]","-t","300","-ar","48000",str(mixed)])
-    final=ROOT/"GLOBAL-AI-WORLD-2026-12-02.mp4"
-    subtitle_filter=f"subtitles={srt}:force_style='FontName=Noto Sans Devanagari,FontSize=24,Outline=2,Shadow=1,Alignment=2,MarginV=150'"
+    final=ROOT/"GLOBAL-AI-WORLD-2026-12-02-CINEMATIC.mp4"
+    subtitle_filter=f"subtitles={srt}:force_style='FontName=Noto Serif Devanagari,FontSize=26,Outline=2,Shadow=1,Alignment=2,MarginV=150'"
     run(["ffmpeg","-y","-i",str(picture),"-i",str(mixed),"-vf",subtitle_filter,
          "-map","0:v:0","-map","1:a:0","-t","300","-c:v","libx264","-preset","medium","-crf","20",
          "-pix_fmt","yuv420p","-r",str(FPS),"-c:a","aac","-b:a","192k","-movflags","+faststart",str(final)])
