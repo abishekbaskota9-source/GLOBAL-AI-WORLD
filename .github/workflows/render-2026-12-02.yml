@@ -1,0 +1,51 @@
+name: Render GLOBAL AI WORLD — 2 Dec 2026 (Free Open Source)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/render_2026_12_02.py"
+      - "production/episode-2026-12-02.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg and Devanagari fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-dejavu-core
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install open-source Python renderer and Piper TTS
+        run: python -m pip install --upgrade pip pillow piper-tts
+      - name: Download free Nepali Piper voice
+        run: |
+          mkdir -p build/voice
+          BASE="https://huggingface.co/rhasspy/piper-voices/resolve/main/ne/ne_NP/chitwan/medium"
+          curl -fL "$BASE/ne_NP-chitwan-medium.onnx" -o build/voice/ne_NP-chitwan-medium.onnx
+          curl -fL "$BASE/ne_NP-chitwan-medium.onnx.json" -o build/voice/ne_NP-chitwan-medium.onnx.json
+          test -s build/voice/ne_NP-chitwan-medium.onnx
+          test -s build/voice/ne_NP-chitwan-medium.onnx.json
+      - name: Render 1080x1920 MP4, Nepali narration and subtitles
+        run: python scripts/render_2026_12_02.py
+      - name: Verify final MP4
+        run: |
+          test -s GLOBAL-AI-WORLD-2026-12-02.mp4
+          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 GLOBAL-AI-WORLD-2026-12-02.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GLOBAL-AI-WORLD-2026-12-02-MP4
+          path: |
+            GLOBAL-AI-WORLD-2026-12-02.mp4
+            build/subtitles.srt
+            build/source-ledger.csv
+          if-no-files-found: error
+          retention-days: 14
