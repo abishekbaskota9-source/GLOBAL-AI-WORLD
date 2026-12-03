@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GLOBAL AI WORLD Tool and Agent Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "name",
+    "canonical_name",
+    "category",
+    "tool_type",
+    "official_url",
+    "verification_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "canonical_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "tool_type": {
+      "enum": [
+        "AI tool",
+        "AI agent platform",
+        "agent framework",
+        "model/API",
+        "automation platform",
+        "developer tool",
+        "other"
+      ]
+    },
+    "vendor": {
+      "type": "string"
+    },
+    "official_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "documentation_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "pricing_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "pricing_model": {
+      "enum": [
+        "free",
+        "freemium",
+        "paid subscription",
+        "usage-based",
+        "open-source self-hosted",
+        "contact sales",
+        "mixed",
+        "unknown"
+      ]
+    },
+    "free_tier": {
+      "type": "string"
+    },
+    "paid_tier": {
+      "type": "string"
+    },
+    "api_available": {
+      "enum": [
+        "yes",
+        "no",
+        "limited",
+        "unknown"
+      ]
+    },
+    "api_docs_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "integrations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "integration_types": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "native",
+          "API",
+          "webhook",
+          "MCP",
+          "SDK",
+          "community",
+          "unknown"
+        ]
+      }
+    },
+    "nepal_availability": {
+      "enum": [
+        "verified available",
+        "verified restricted",
+        "verified unavailable",
+        "unknown"
+      ]
+    },
+    "nepal_evidence_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authentication_required": {
+      "type": "string"
+    },
+    "real_world_use_case": {
+      "type": "string"
+    },
+    "setup_steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "security_privacy_notes": {
+      "type": "string"
+    },
+    "license_or_terms_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "evidence_urls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "verification_status": {
+      "enum": [
+        "candidate",
+        "pending",
+        "partially verified",
+        "verified",
+        "discontinued",
+        "not a usable product",
+        "duplicate"
+      ]
+    },
+    "verification_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "duplicate_of": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
