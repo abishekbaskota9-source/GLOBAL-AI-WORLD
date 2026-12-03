@@ -1,0 +1,129 @@
+{
+  "brand": "GLOBAL AI WORLD",
+  "tagline": "UNDERSTAND AI. USE AI. BUILD THE FUTURE.",
+  "production_date": "2026-12-03",
+  "duration_seconds": 300,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "Nepali male Sagar Neural, measured professional technology-news delivery",
+  "visual_style": "premium dark navy, electric blue, purple and restrained gold; original cinematic motion graphics",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 15,
+      "title": "आजको Global AI Intelligence",
+      "kicker": "३ डिसेम्बर २०२६",
+      "visual": "brand",
+      "narration": "नमस्कार। स्वागत छ GLOBAL AI WORLD मा। आजको विश्व AI बुलेटिनमा नयाँ voice AI, साइबर सुरक्षा, AI कम्पनीको वित्तीय नतिजा र व्यवसायमा AI कसरी उपयोग गर्ने भन्ने कुरा तथ्यसहित बुझौँ।"
+    },
+    {
+      "start": 15,
+      "duration": 40,
+      "title": "Google Gemini 4 Live: आवाजमा नयाँ गति",
+      "kicker": "INDEPENDENTLY REPORTED • 3 DEC 2026",
+      "visual": "headline",
+      "narration": "आजको प्रमुख उत्पादन समाचार Google को Gemini 4 Live हो। डिसेम्बर तीनमा प्रकाशित The Verge को रिपोर्टअनुसार Google ले Gemini 4 Live voice model र अद्यावधिक Live Translate प्रस्तुत गरेको छ। रिपोर्टमा अघिल्लो संस्करणभन्दा तीन गुणाभन्दा बढी छिटो प्रतिक्रिया, दुई हजारभन्दा बढी preset voices र live camera वा screen बाट परिवर्तन पहिचान गर्ने proactive video सुविधा उल्लेख छ। केही सुविधा Gemini app, Search Live र AI Studio मा उपलब्ध हुने बताइएको छ; सबै सुविधा सबै देश वा प्रयोगकर्तालाई एकै समयमा खुलेका छन् भन्ने अर्थ होइन। यो स्वतन्त्र सञ्चारमाध्यमको रिपोर्ट हो। उपलब्धता र rollout आफ्नो आधिकारिक Google app तथा developer documentation मा जाँच्नुहोस्।"
+    },
+    {
+      "start": 55,
+      "duration": 40,
+      "title": "Anthropic: AI Safety र Encryption",
+      "kicker": "REUTERS • 2 DEC 2026",
+      "visual": "safety",
+      "narration": "दोस्रो महत्त्वपूर्ण विषय AI र साइबर सुरक्षाको सम्बन्ध हो। Reuters को डिसेम्बर दुईको रिपोर्टअनुसार अमेरिकी NSA ले केही cryptographic प्रणालीबारे AI कम्पनीका नयाँ खोजले दीर्घकालीन जोखिम बढाउन सक्ने चेतावनी दिएको छ। तर NSA, CISA र White House का सम्बन्धित अधिकारीको संयुक्त भनाइले अहिले तत्काल वा व्यापक सुरक्षा भंग भएको निष्कर्ष दिएको छैन। Anthropic को गणितीय अनुसन्धानबारे पनि चर्चा छ, तर त्यसले आजका बैंकिङ पासवर्ड वा सामान्य encryption तोडिसकेको प्रमाण छैन। मुख्य सन्देश आतंक होइन—संस्थाले post-quantum cryptography को तयारी, software update र सुरक्षा परीक्षणलाई प्राथमिकता दिनुपर्छ।"
+    },
+    {
+      "start": 95,
+      "duration": 45,
+      "title": "आजको AI Masterclass: सुरक्षित ग्राहक सेवा Workflow",
+      "kicker": "PRACTICAL • BEGINNER FRIENDLY",
+      "visual": "workflow",
+      "narration": "अब आजको व्यावहारिक पाठ। ग्राहकको message बाट जवाफ तयार गर्ने AI workflow बनाउँदा पाँच चरण अपनाउनुहोस्। पहिलो, ग्राहकको नाम, सम्पर्क र प्रश्न मात्र आवश्यकताअनुसार संकलन गर्नुहोस्। दोस्रो, AI लाई message लाई बिक्री, support वा सामान्य सोधपुछ भनेर वर्गीकरण गर्न लगाउनुहोस्। तेस्रो, जवाफको draft बनाउँदा उपलब्ध तथ्य मात्रै प्रयोग गर्न र नथाहा भएको कुरा स्पष्ट रूपमा चिनाउन भन्नुहोस्। चौथो, कर्मचारीले तथ्य, भाषा र गोपनीयता जाँचेर approve गरोस्। पाँचौँ, स्वीकृत जवाफ मात्र पठाउनुहोस् र CRM मा status राख्नुहोस्। परीक्षणका लागि यस्तो prompt लेख्नुहोस्: ‘यो ग्राहक सन्देशलाई वर्गीकरण गर, मुख्य आवश्यकता निकाल, तथ्य नबनाई छोटो नेपाली जवाफको मस्यौदा देऊ, र मानव स्वीकृति आवश्यक छ भनेर चिनाऊ।’ ChatGPT, Gemini वा Claude को उपलब्ध chat interface बाट यो अभ्यास सुरु गर्न सकिन्छ। सेवा free, paid वा region अनुसार फरक हुन सक्छ; official pricing जाँच्नुहोस्। संवेदनशील ग्राहक विवरण सार्वजनिक prompt मा नराख्नुहोस्।"
+    },
+    {
+      "start": 140,
+      "duration": 35,
+      "title": "व्यवसायमा AI: Automation भन्दा पहिले मापन",
+      "kicker": "SMALL BUSINESS OPERATIONS",
+      "visual": "business",
+      "narration": "सानो व्यवसायमा AI को मूल्य केवल आकर्षक demo होइन, मापनयोग्य सुधार हो। उदाहरणका लागि, दिनभरि आउने ग्राहक inquiry लाई एउटै inbox मा ल्याउनुहोस्। AI ले विषय छुट्याओस्, जवाफको draft बनाओस् र अधुरो विवरण देखाओस्। मानिसले स्वीकृत गरेपछि मात्र ग्राहकलाई पठाउनुहोस्। सुरु गर्नुअघि औसत response time, गल्तीको दर र कर्मचारीले खर्च गरेको समय टिप्नुहोस्। दुई हप्तापछि उही सूचक तुलना गर्नुहोस्। गोपनीयता, पहुँच अनुमति र audit log सुरुबाटै राख्नुहोस्।"
+    },
+    {
+      "start": 175,
+      "duration": 45,
+      "title": "AI Economy: NVIDIA Q3 FY2027",
+      "kicker": "OFFICIAL RESULTS • 17 NOV 2026 • USD",
+      "visual": "chart",
+      "metrics": [
+        {
+          "label": "Total revenue",
+          "value": 115.8,
+          "unit": "USD bn"
+        },
+        {
+          "label": "Data Center",
+          "value": 107.6,
+          "unit": "USD bn"
+        }
+      ],
+      "narration": "AI अर्थतन्त्रको वित्तीय संकेतकका रूपमा NVIDIA को पछिल्लो उपलब्ध आधिकारिक त्रैमासिक नतिजा हेरौँ। नोभेम्बर सत्रमा प्रकाशित Q3 fiscal 2027 नतिजाअनुसार, अक्टोबर पच्चीसमा समाप्त भएको त्रैमासिकमा कुल आम्दानी 115.8 अर्ब अमेरिकी डलर थियो, अघिल्लो वर्षको सोही अवधिभन्दा 103 प्रतिशत बढी। Data Center आम्दानी 107.6 अर्ब डलर, वार्षिक रूपमा 110 प्रतिशत बढी थियो। यी कम्पनीले रिपोर्ट गरेका वास्तविक quarterly revenue हुन्। यो शेयरको मूल्य, नाफाको भविष्यवाणी वा लगानी सिफारिस होइन। यसले AI compute को माग र data-centre विस्तारको आकार देखाउँछ। तर ऊर्जा, cooling, chip supply, प्रतिस्पर्धा, ग्राहकको लगानी क्षमता र मूल्यांकन पनि जोखिमका पक्ष हुन्।"
+    },
+    {
+      "start": 220,
+      "duration": 40,
+      "title": "C3.ai: Enterprise AI को व्यावसायिक परीक्षा",
+      "kicker": "INDEPENDENTLY REPORTED • 3 DEC 2026",
+      "visual": "models",
+      "narration": "Enterprise AI बजारमा अर्को संकेत C3.ai को पछिल्लो नतिजा हो। डिसेम्बर तीनमा प्रकाशित Barron's को रिपोर्टअनुसार, अक्टोबरमा समाप्त त्रैमासिकको आम्दानी 53.2 मिलियन अमेरिकी डलर थियो, जबकि कम्पनीले आफ्नो नयाँ C3 Code केन्द्रित व्यवसायिक मोडेलतर्फ संक्रमण गरिरहेको छ। कम्पनीले आगामी अवधिका लागि पुरानो guidance फिर्ता लिएको रिपोर्ट छ। यो एउटा सूचीबद्ध AI software कम्पनीको उदाहरण हो—AI को बजार बढ्दैमा प्रत्येक AI vendor स्वतः सफल हुन्छ भन्ने होइन। ग्राहकले समाधानबाट कति लागत बचत, कति आम्दानी र कति भरपर्दो परिणाम पाए भन्ने कुरा निर्णायक हुन्छ।"
+    },
+    {
+      "start": 260,
+      "duration": 25,
+      "title": "आजका चार AI Takeaways",
+      "kicker": "VERIFY • TEST • MEASURE • SECURE",
+      "visual": "takeaways",
+      "narration": "आजका चार निष्कर्ष। पहिलो, voice AI मा गति र live context महत्त्वपूर्ण बन्दैछ। दोस्रो, encryption सम्बन्धी खबरलाई प्रमाण र जोखिमको स्तर छुट्याएर बुझौँ। तेस्रो, ग्राहक सेवा workflow मा AI draft र मानव स्वीकृति सँगै राखौँ। चौथो, AI कम्पनीको मूल्यांकन गर्दा revenue, लागत, ऊर्जा र वास्तविक ग्राहक उपयोग जाँचौँ।"
+    },
+    {
+      "start": 285,
+      "duration": 15,
+      "title": "Understand AI. Use AI. Build the Future.",
+      "kicker": "GLOBAL AI WORLD",
+      "visual": "outro",
+      "narration": "यो थियो आजको GLOBAL AI WORLD। तथ्य जाँचौँ, सीप बढाऔँ र जिम्मेवार तरिकाले AI प्रयोग गरौँ। UNDERSTAND AI. USE AI. BUILD THE FUTURE."
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "The Verge",
+      "date": "2026-12-03",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "claim": "Independent report on Gemini 4 Live, Live Translate and proactive video; rollout statements are attributed to reporting."
+    },
+    {
+      "publisher": "Reuters",
+      "date": "2026-12-02",
+      "url": "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/",
+      "claim": "NSA/CISA/ONCD warning; not an immediate or widespread threat; details not fully disclosed."
+    },
+    {
+      "publisher": "NVIDIA",
+      "date": "2026-11-17",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/",
+      "claim": "Q3 FY2027 total revenue 115.8bn USD and Data Center revenue 107.6bn USD; actual reported results."
+    },
+    {
+      "publisher": "Barron's",
+      "date": "2026-12-03",
+      "url": "https://www.barrons.com/articles/c3-ai-earnings-stock-price-dbda3480",
+      "claim": "Independent report on C3.ai quarterly revenue, withdrawn guidance and C3 Code transition."
+    },
+    {
+      "publisher": "Anthropic",
+      "date": "2026-11-30",
+      "url": "https://www.anthropic.com/news",
+      "claim": "Company newsroom for current model, safety and cryptography disclosures; related encryption claims in this episode are attributed to Reuters and not presented as proven attacks."
+    }
+  ]
+}
