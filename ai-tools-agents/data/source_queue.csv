@@ -1,0 +1,7 @@
+source_id,source_name,source_status,source_record_ref,official_url,documentation_url,reason_for_inclusion,review_status,review_notes,last_checked
+candidate-001,n8n,candidate_unverified,,,,AI workflow automation platform candidate,pending,,
+candidate-002,CrewAI,candidate_unverified,,,,Multi-agent framework candidate,pending,,
+candidate-003,OpenAI Agents SDK,candidate_unverified,,,,Official agent SDK candidate,pending,,
+candidate-004,Dify,candidate_unverified,,,,LLM application and agent workflow platform candidate,pending,,
+candidate-005,LangGraph,candidate_unverified,,,,Agent orchestration framework candidate,pending,,
+candidate-006,Relevance AI,candidate_unverified,,,,AI agent and workflow platform candidate,pending,,
