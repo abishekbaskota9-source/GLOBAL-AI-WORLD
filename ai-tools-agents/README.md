@@ -49,7 +49,7 @@ Project scaffold created 2026-12-03. This date does not verify individual vendor
 
 ## Source intake import — 2026-12-03
 
-The 341 records classified as \`STILL USEFUL\` in \`Video_Tools_Agents_Practical_Audit_v2.xlsx\` have been imported into five CSV batches under \`data/source-intake/\`.
+The 341 records classified as `STILL USEFUL` in `Video_Tools_Agents_Practical_Audit_v2.xlsx` have been imported into five CSV batches under `data/source-intake/`.
 
 | Batch | Records |
 |---|---:|
@@ -60,13 +60,13 @@ The 341 records classified as \`STILL USEFUL\` in \`Video_Tools_Agents_Practical
 | [source-queue-005.csv](data/source-intake/source-queue-005.csv) | 65 |
 | **Total** | **341** |
 
-The batch files preserve source IDs, original source indexes, detected tool names, categories, original source URLs and source dates. All 341 entries remain \`NOT_VERIFIED\`; these are source leads, not confirmed products. Exact source-ID and original-URL uniqueness checks passed.
+The batch files preserve source IDs, original source indexes, detected tool names, categories, original source URLs and source dates. All 341 entries remain `NOT_VERIFIED`; these are source leads, not confirmed products. Exact source-ID and original-URL uniqueness checks passed.
 
 See the [source import and initial candidate audit report](reports/source-import-and-initial-audit-2026-12-03.md).
 
 ## Initial candidate catalogue
 
-Six preliminary product/framework records are now in \`data/tools.csv\`: n8n, CrewAI, OpenAI Agents SDK, Dify, LangGraph and Relevance AI. All are marked \`partially verified\`. Nepal availability remains unknown for five; OpenAI's API supported-country list includes Nepal. No live account, billing or hands-on workflow tests have been claimed.
+Six preliminary product/framework records are now in `data/tools.csv`: n8n, CrewAI, OpenAI Agents SDK, Dify, LangGraph and Relevance AI. All are marked `partially verified`. Nepal availability remains unknown for five; OpenAI's API supported-country list includes Nepal. No live account, billing or hands-on workflow tests have been claimed.
 
 ## Current status
 
