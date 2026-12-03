@@ -60,7 +60,7 @@ The 341 records classified as `STILL USEFUL` in `Video_Tools_Agents_Practical_Au
 | [source-queue-005.csv](data/source-intake/source-queue-005.csv) | 65 |
 | **Total** | **341** |
 
-The batch files preserve source IDs, original source indexes, detected tool names, categories, original source URLs and source dates. All 341 entries remain `NOT_VERIFIED`; these are source leads, not confirmed products. Exact source-ID and original-URL uniqueness checks passed.
+The batch files preserve source IDs, original source indexes, detected tool names, categories, original source URLs and source dates. The original workbook's practical assessment for every source is preserved in [source-assessments-001.csv](data/source-intake/source-assessments-001.csv) and [source-assessments-002.csv](data/source-intake/source-assessments-002.csv). All 341 entries remain `NOT_VERIFIED`; these are source leads, not confirmed products. Exact source-ID and original-URL uniqueness checks passed.
 
 See the [source import and initial candidate audit report](reports/source-import-and-initial-audit-2026-12-03.md).
 
