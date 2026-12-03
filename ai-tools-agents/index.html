@@ -90,20 +90,20 @@ function esc(x){return String(x||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function linkifyToolSites(value){
  const raw=String(value||'').trim();
  if(!raw||/not identified|not verified|needs manual verification/i.test(raw)) return '<span class="muted">'+esc(raw||'No official website link supplied')+'</span>';
- const parts=raw.split(/\\s*\\|\\s*/).filter(Boolean);
- return parts.map(part=>{
-  const m=part.match(/^(.*?):\\s*(https?:\\/\\/\\S+)$/i);
-  const urlMatch=part.match(/https?:\\/\\/\\S+/i);
-  if(!urlMatch) return '<span>'+esc(part)+'</span>';
-  const url=urlMatch[0].replace(/[),.;]+$/,'');
-  const label=m?m[1].trim():url;
-  try{const u=new URL(url);if(!['http:','https:'].includes(u.protocol))return esc(part)}catch(e){return esc(part)}
+ return raw.split('|').map(part=>{
+  part=part.trim();
+  const pos=part.indexOf('http://')>=0?part.indexOf('http://'):part.indexOf('https://');
+  if(pos<0)return '<span>'+esc(part)+'</span>';
+  const label=part.slice(0,pos).replace(/[:\\s]+$/,'').trim()||part.slice(pos);
+  const url=part.slice(pos).trim().replace(/[),.;]+$/,'');
+  let parsed;try{parsed=new URL(url)}catch(e){return esc(part)}
+  if(parsed.protocol!=='http:'&&parsed.protocol!=='https:')return esc(part);
   return '<a class="source-link" target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' — '+esc(url)+' ↗</a>';
  }).join('<br>');
 }
 function sourceVideoLink(url){
  const u=String(url||'').trim();
- if(!/^https?:\\/\\//i.test(u))return '<span class="muted">Original Facebook video URL not supplied</span>';
+ if(!(u.startsWith('https://')||u.startsWith('http://')))return '<span class="muted">Original Facebook video URL not supplied</span>';
  return '<a class="source-link video-link" target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">Open original Facebook video / post ↗</a>';
 }
 function render(){
