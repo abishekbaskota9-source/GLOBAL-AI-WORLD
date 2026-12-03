@@ -76,3 +76,10 @@ Six preliminary product/framework records are now in `data/tools.csv`: n8n, Crew
 - Full 341-source content review: pending.
 - Nepal account/payment testing: pending.
 - Hands-on integrations and tutorials: pending.
+
+## Automated validation
+
+- Validator: [\`scripts/validate_catalogue.py\`](scripts/validate_catalogue.py)
+- GitHub Actions workflow: [\`validate-ai-tools-catalogue.yml\`](../.github/workflows/validate-ai-tools-catalogue.yml)
+- The validator checks batch row counts, unique source IDs and URLs, source status, assessment-map coverage/distribution, catalogue enums and JSON-array fields.
+- A local connector-side structural check passed for 341 source records, 341 assessment mappings and six catalogue records. GitHub Actions execution has not yet been confirmed.
