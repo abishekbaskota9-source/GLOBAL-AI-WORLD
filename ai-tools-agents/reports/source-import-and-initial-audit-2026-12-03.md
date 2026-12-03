@@ -88,7 +88,7 @@ Each row has:
 - `source_status`
 - `verification_status`
 
-The `data/source_queue.csv` file is the intake manifest and candidate queue. `data/tools.csv` is the canonical product catalogue and contains only named product/framework records.
+The `data/source_queue.csv` file is the intake manifest and candidate queue. The original practical assessment for all 341 source IDs is preserved in `data/source-intake/source-assessments-001.csv` (171 rows) and `source-assessments-002.csv` (170 rows). `data/tools.csv` is the canonical product catalogue and contains only named product/framework records.
 
 ## 4. Initial candidate research
 
@@ -168,6 +168,7 @@ All six candidates remain `partially verified`. Official product/documentation p
 
 - [x] Correct GLOBAL AI WORLD repository and project folder located.
 - [x] 341 Still_Useful source records imported into five CSV batches.
+- [x] Original practical-assessment labels mapped back to all 341 source IDs in two assessment files.
 - [x] Intake manifest updated.
 - [x] Six candidate records added to canonical tools CSV.
 - [x] Official-source research started and evidence URLs recorded.
