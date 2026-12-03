@@ -4,9 +4,9 @@ intake-batch-002,Still_Useful source batch 2 of 5,source_batch_imported,ai-tools
 intake-batch-003,Still_Useful source batch 3 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-003.csv,,,,imported,"69 source records; all are source leads, not verified tools",2026-12-03
 intake-batch-004,Still_Useful source batch 4 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-004.csv,,,,imported,"69 source records; all are source leads, not verified tools",2026-12-03
 intake-batch-005,Still_Useful source batch 5 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-005.csv,,,,imported,"65 source records; all are source leads, not verified tools",2026-12-03
-candidate-001,n8n,candidate_partially_verified,,,,AI workflow automation platform candidate ,partially_verified,"Official research started; not marked verified",2026-12-03
-candidate-002,CrewAI,candidate_partially_verified,,,,Multi-agent framework candidate ,partially_verified,"Official research started; not marked verified",2026-12-03
-candidate-003,OpenAI Agents SDK,candidate_partially_verified,,,,Official agent SDK candidate ,partially_verified,"Official research started; not marked verified",2026-12-03
-candidate-004,Dify,candidate_partially_verified,,,,LLM application and agent workflow platform candidate ,partially_verified,"Official research started; not marked verified",2026-12-03
-candidate-005,LangGraph,candidate_partially_verified,,,,Agent orchestration framework candidate ,partially_verified,"Official research started; not marked verified",2026-12-03
-candidate-006,Relevance AI,candidate_partially_verified,,,,AI agent and workflow platform candidate ,partially_verified,"Official research started; not marked verified",2026-12-03
+candidate-001,n8n,candidate_partially_verified,,,,AI workflow automation platform candidate,partially_verified,"Official primary-source evidence reviewed; live account, Nepal and hands-on tests remain pending",2026-12-03
+candidate-002,CrewAI,candidate_partially_verified,,,,Multi-agent framework candidate,partially_verified,"Official primary-source evidence reviewed; live account, Nepal and hands-on tests remain pending",2026-12-03
+candidate-003,OpenAI Agents SDK,candidate_partially_verified,,,,Official agent SDK candidate,partially_verified,"Official primary-source evidence reviewed; live account, Nepal and hands-on tests remain pending",2026-12-03
+candidate-004,Dify,candidate_partially_verified,,,,LLM application and agent workflow platform candidate,partially_verified,"Official primary-source evidence reviewed; live account, Nepal and hands-on tests remain pending",2026-12-03
+candidate-005,LangGraph,candidate_partially_verified,,,,Agent orchestration framework candidate,partially_verified,"Official primary-source evidence reviewed; live account, Nepal and hands-on tests remain pending",2026-12-03
+candidate-006,Relevance AI,candidate_partially_verified,,,,AI agent and workflow platform candidate,partially_verified,"Official primary-source evidence reviewed; live account, Nepal and hands-on tests remain pending",2026-12-03
