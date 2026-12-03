@@ -7,3 +7,5 @@
 - Added six preliminary candidate records (n8n, CrewAI, OpenAI Agents SDK, Dify, LangGraph, Relevance AI); all are partially verified, not fully verified.
 - Added the source-import and initial candidate audit report.
 - Verified 341 unique source IDs and 341 unique original source URLs across the imported batches.
+
+- Added source-assessment maps preserving the original practical assessment for all 341 imported source IDs.
