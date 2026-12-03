@@ -46,3 +46,33 @@ Also use `discontinued`, `not a usable product` or `duplicate` where evidence su
 - `CHANGELOG.md`: auditable project changes.
 
 Project scaffold created 2026-12-03. This date does not verify individual vendor claims; each record has its own verification date.
+
+## Source intake import — 2026-12-03
+
+The 341 records classified as \`STILL USEFUL\` in \`Video_Tools_Agents_Practical_Audit_v2.xlsx\` have been imported into five CSV batches under \`data/source-intake/\`.
+
+| Batch | Records |
+|---|---:|
+| [source-queue-001.csv](data/source-intake/source-queue-001.csv) | 69 |
+| [source-queue-002.csv](data/source-intake/source-queue-002.csv) | 69 |
+| [source-queue-003.csv](data/source-intake/source-queue-003.csv) | 69 |
+| [source-queue-004.csv](data/source-intake/source-queue-004.csv) | 69 |
+| [source-queue-005.csv](data/source-intake/source-queue-005.csv) | 65 |
+| **Total** | **341** |
+
+The batch files preserve source IDs, original source indexes, detected tool names, categories, original source URLs and source dates. All 341 entries remain \`NOT_VERIFIED\`; these are source leads, not confirmed products. Exact source-ID and original-URL uniqueness checks passed.
+
+See the [source import and initial candidate audit report](reports/source-import-and-initial-audit-2026-12-03.md).
+
+## Initial candidate catalogue
+
+Six preliminary product/framework records are now in \`data/tools.csv\`: n8n, CrewAI, OpenAI Agents SDK, Dify, LangGraph and Relevance AI. All are marked \`partially verified\`. Nepal availability remains unknown for five; OpenAI's API supported-country list includes Nepal. No live account, billing or hands-on workflow tests have been claimed.
+
+## Current status
+
+- Source intake: 341/341 imported and structurally checked.
+- Product verification: 6 preliminary records, all partially verified.
+- Product-level deduplication: pending.
+- Full 341-source content review: pending.
+- Nepal account/payment testing: pending.
+- Hands-on integrations and tutorials: pending.
