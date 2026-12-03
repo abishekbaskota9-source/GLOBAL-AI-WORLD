@@ -51,7 +51,7 @@ footer{border-top:1px solid var(--line);padding:30px 20px;text-align:center;colo
 <div class="card"><h3>Invoice Processing</h3><p>Read document → extract fields → validate → human approval.</p><span class="pill">OCR</span><span class="pill">Finance</span></div>
 <div class="card"><h3>Website & App</h3><p>Requirements → prototype → database → security test → deployment.</p><span class="pill">Coding</span><span class="pill">Database</span></div>
 <div class="card"><h3>Research & Reporting</h3><p>Collect sources → summarize → cite evidence → verify numbers.</p><span class="pill">Research</span><span class="pill">Analytics</span></div></div></section>
-<section id="database"><h2>04 — तपाईंको Database बाट Facebook video index</h2><p class="muted">CSV companion file बाट उपलब्ध records लोड हुन्छन्। कुनै field नदिइएको भए अनुमान गरिँदैन।</p>
+<section id="database"><h2>04 — तपाईंको Database बाट Facebook video index</h2><p class="muted">341 वटा STILL USEFUL Facebook source records लोड हुन्छन्। Creator, maker, original video, tool, demonstration, date, assessment र verification fields छुट्टाछुट्टै देखाइन्छन्।</p>
 <div class="filters"><input id="q" placeholder="Search Page, tool, description..." oninput="render()"><select id="assess" onchange="render()"><option value="">All assessments</option><option>High potential</option><option>Medium</option><option>Low/Medium</option><option>Exclude</option></select><select id="category" onchange="render()"><option value="">All categories</option></select><button onclick="loadData()">Reload database</button></div>
 <div id="status" class="callout">Loading source database…</div><div id="records"></div></section>
 <section id="method"><h2>05 — Verification & safety checklist</h2><ul>
@@ -61,8 +61,37 @@ footer{border-top:1px solid var(--line);padding:30px 20px;text-align:center;colo
 <script>
 let rows=[];
 function parseCSV(s){let out=[],row=[],v="",q=false;for(let i=0;i<s.length;i++){let c=s[i],n=s[i+1];if(c=='"'&&q&&n=='"'){v+='"';i++}else if(c=='"'){q=!q}else if(c==','&&!q){row.push(v);v=""}else if((c=='\n'||c=='\r')&&!q){if(c=='\r'&&n=='\n')i++;row.push(v);if(row.some(x=>x.trim()))out.push(row);row=[];v=""}else v+=c}if(v||row.length){row.push(v);out.push(row)}let h=out.shift();return out.map(a=>Object.fromEntries(h.map((k,i)=>[k,a[i]||""])));}
-async function loadData(){let s=document.getElementById('status');s.textContent='Loading CSV…';try{let r=await fetch('./data/video_business_guide.csv');if(!r.ok)throw Error('CSV file not found ('+r.status+')');rows=parseCSV(await r.text());let cats=[...new Set(rows.map(x=>x.tool_category).filter(Boolean))].sort();document.getElementById('category').innerHTML='<option value="">All categories</option>'+cats.map(c=>'<option>'+esc(c)+'</option>').join('');s.textContent=rows.length+' source records loaded from the supplied audit CSV. These are source records, not independently verified products.';render()}catch(e){s.textContent='Database load failed: '+e.message+'. Open this page through GitHub Pages or a local web server so the relative CSV file can load.'}}
+async function loadData(){
+ let s=document.getElementById('status');s.textContent='Loading all 341 source records…';
+ try{
+  const base=await fetch('./data/video_business_guide.csv');
+  if(!base.ok)throw Error('Main CSV unavailable ('+base.status+')');
+  rows=parseCSV(await base.text());
+  const parts=await Promise.all([
+   fetch('./data/video_business_guide_delta.csv.gz.b64.part1'),
+   fetch('./data/video_business_guide_delta.csv.gz.b64.part2')
+  ]);
+  if(parts.some(x=>!x.ok))throw Error('Additional 110-record data package unavailable');
+  const b64=(await parts[0].text()).trim()+(await parts[1].text()).trim();
+  const binary=atob(b64),bytes=new Uint8Array(binary.length);
+  for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+  if(!('DecompressionStream' in window))throw Error('This browser does not support compressed database loading. Please use a recent Chrome, Edge or Firefox browser.');
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const delta=parseCSV(await new Response(stream).text());
+  rows=rows.concat(delta);
+  const seen=new Set();rows=rows.filter(x=>{const k=String(x.source_index||'');if(!k||seen.has(k))return false;seen.add(k);return true;});
+  let cats=[...new Set(rows.map(x=>x.tool_category).filter(Boolean))].sort();
+  document.getElementById('category').innerHTML='<option value="">All categories</option>'+cats.map(c=>'<option>'+esc(c)+'</option>').join('');
+  s.textContent=rows.length+' of 341 STILL USEFUL Facebook source records loaded. Source details are preserved; product and developer verification remains separate.';
+  render();
+ }catch(e){s.textContent='Database load failed: '+e.message+'. Reload the page or open it in a modern browser.'}
+}
 function esc(x){return String(x||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function render(){let q=document.getElementById('q').value.toLowerCase(),a=document.getElementById('assess').value,c=document.getElementById('category').value;let filtered=rows.filter(x=>(!q||[x.video_creator_facebook_author,x.tool_or_agent_detected,x.what_video_demonstrates,x.practical_business_application,x.original_video_link].join(' ').toLowerCase().includes(q))&&(!a||x.original_assessment.includes(a))&&(!c||x.tool_category===c));document.getElementById('records').innerHTML=filtered.slice(0,250).map(x=>'<article class="record"><h3>'+esc(x.tool_or_agent_detected||'Tool not explicitly identified')+'</h3><p><b>Facebook Page / Video Creator:</b> '+esc(x.video_creator_facebook_author)+'</p><p><b>What the video demonstrates:</b> '+esc(x.what_video_demonstrates)+'</p><p><b>Category:</b> '+esc(x.tool_category)+' · <b>Source date:</b> '+esc(x.source_date)+'</p><p><b>Assessment:</b> '+esc(x.original_assessment)+'</p><p><b>Business application:</b> '+esc(x.practical_business_application)+'</p><p><b>Verification:</b> '+esc(x.source_verification_status)+'</p><p><a target="_blank" rel="noopener" href="'+esc(x.original_video_link)+'">Open original Facebook video/post ↗</a></p></article>').join('')||'<p>No matching records.</p>';if(filtered.length>250)document.getElementById('records').insertAdjacentHTML('beforeend','<p class="muted">Showing first 250 matches. Narrow your search to view more.</p>')}
+function render(){
+ let q=document.getElementById('q').value.toLowerCase(),a=document.getElementById('assess').value,c=document.getElementById('category').value;
+ let filtered=rows.filter(x=>(!q||[x.source_index,x.video_creator_facebook_author,x.tool_or_agent_detected,x.what_video_demonstrates,x.practical_business_application,x.tool_maker_developer_provisional].join(' ').toLowerCase().includes(q))&&(!a||x.original_assessment.includes(a))&&(!c||x.tool_category===c));
+ document.getElementById('records').innerHTML=filtered.slice(0,250).map(x=>'<article class="record"><h3>'+esc(x.tool_or_agent_detected||'Tool not explicitly identified')+'</h3><p><b>Source record:</b> '+esc(x.source_index)+' · <b>Category:</b> '+esc(x.tool_category)+'</p><p><b>Facebook Page / Video Creator:</b> '+esc(x.video_creator_facebook_author)+'</p><p><b>Tool maker / developer (provisional):</b> '+esc(x.tool_maker_developer_provisional)+'</p><p><b>What the video demonstrates:</b> '+esc(x.what_video_demonstrates)+'</p><p><b>Assessment:</b> '+esc(x.original_assessment)+'</p><p><b>Potential business application:</b> '+esc(x.practical_business_application)+'</p><p><b>Official tool website(s):</b> '+esc(x.official_tool_website_links)+'</p><p><b>Website verification:</b> '+esc(x.official_website_verification_status)+'</p><p><b>Source date / type:</b> '+esc(x.source_date)+' · '+esc(x.record_type||'')+'</p><p><b>Source platform:</b> '+esc(x.video_source_platform||'Facebook')+'</p><p><b>YouTube channel:</b> '+esc(x.youtube_channel_name||'Not supplied; original source is Facebook')+'</p><p><b>Source verification:</b> '+esc(x.source_verification_status)+'</p><p><a target="_blank" rel="noopener" href="'+esc(x.original_video_link)+'">Open original Facebook video/post ↗</a></p></article>').join('')||'<p>No matching records.</p>';
+ if(filtered.length>250)document.getElementById('records').insertAdjacentHTML('beforeend','<p class="muted">Showing first 250 matches. Narrow your search to view more.</p>')
+}
 loadData();
 </script></body></html>
