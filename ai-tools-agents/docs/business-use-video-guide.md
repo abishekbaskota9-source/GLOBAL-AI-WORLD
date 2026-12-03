@@ -182,9 +182,84 @@ This is a reference architecture, not a claim that every service is free or avai
 9. Document SOPs and rollback steps.
 10. Only then move to production.
 
-## 6. Facebook Page and original video learning index\n\nUse the Facebook Page / Video Creator names and original Facebook video links from the supplied workbook. This project does not substitute YouTube channels. Each record should preserve the creator/page name, original Facebook URL, detected tool/agent, video demonstration summary, source date and original assessment.\n\nThe interactive HTML visual guide is available at [docs/business-ai-visual-guide.html](./business-ai-visual-guide.html). It loads the companion CSV, supports search and filtering, and includes workflow diagrams and business-use visuals.\n\n**Database coverage note:** the current CSV has 286 data records, not all 341. Re-import the remaining 55 source records from the original workbook before marking the 341-record import complete.\n\n### How to learn from each Facebook source
+## 6. Facebook Page and original video learning index
 
-For each Facebook source, open the original post/reel, note the Page / creator shown in the workbook, identify the product demonstrated, and compare the demonstration against the product's official website and documentation. A Facebook creator is not necessarily the software developer.\n\n## 7. How to judge a Facebook video before copying it\n\nA video is **not** a verified product or business case simply because the creator demonstrates an interface.\n\nCheck these items:\n- Is the Facebook Page / creator name preserved exactly from the supplied database?\n- Does the original Facebook link open the matching post/reel?\n- What exact product and version are shown?\n- Does the official product website and documentation exist?\n- Does the official documentation support the demonstrated feature?\n- Is it free, paid, limited, trial-only or API-billed?\n- Does it work from Nepal? Test signup, payment and access separately.\n- Does it use official APIs or an unsupported workaround?\n- Does it request excessive account permissions?\n- Can the same result be reproduced with a test account and safe data?\n- Does it comply with copyright, privacy, platform terms and local law?\n\n**Red flags:** guaranteed-income claims, comment-to-DM link bait, bypassing subscriptions, copying another creator's content, scraping personal data without permission, and tools that promise access to paid models without an authorized route.\n\n## 8. Video and product attribution policy\n\nEach record must keep these identities separate:\n\n1. **Facebook Page / Video Creator:** the name supplied by the original workbook. It is source attribution, not identity verification.\n2. **Original Facebook video/post:** the supplied Facebook URL and source date.\n3. **Tool maker / developer:** provisional vendor attribution from the workbook; confirm against official website, documentation or repository.\n4. **Tool / Agent:** canonical product name. If not explicitly identified, preserve that status instead of guessing.\n5. **Video evidence:** original link, date, description and what the source says was demonstrated.\n6. **Business use case:** a proposed application, not proof that the product has passed production testing.\n\nNever combine the Facebook video creator with the tool developer. A creator reviewing a product is not its maker.\n\n## 9. Recommended first 10 business pilots\n\n| Priority | Pilot | Example result to measure |\n|---:|---|---|\n| 1 | Lead capture → CRM → follow-up draft | First-response time and lead conversion |\n| 2 | Website/WhatsApp FAQ assistant | Resolution and escalation rate |\n| 3 | Appointment booking reminders | Missed appointments |\n| 4 | Invoice extraction and review queue | Processing time and extraction errors |\n| 5 | Social content repurposing | Cost/time per approved post |\n| 6 | Product catalogue description generator | Listing preparation time and correction rate |\n| 7 | Customer feedback classification | Time to identify recurring issues |\n| 8 | Document search assistant | Staff time to find correct SOP/policy |\n| 9 | Weekly sales dashboard summary | Reporting time and data accuracy |\n| 10 | Website enquiry triage | Qualified enquiry rate and handoff speed |\n\nThese are suggested pilots, not claimed completed implementations.\n\n## 10. Current project status\n\n- [x] Source workbook contains 341 STILL USEFUL Facebook source records.\n- [x] Current companion CSV contains 286 extracted records; 55 still need re-import.\n- [x] Available rows preserve Facebook Page / Video Creator names, source descriptions, Facebook links, dates and original assessments.\n- [x] Business-use tags and proposed applications are included in the available companion records.\n- [x] Database-driven HTML visual guide created.\n- [ ] Re-import the remaining 55 records from the original workbook.\n- [ ] Verify each original Facebook Page and direct video playback.\n- [ ] Independently verify tool-maker attributions and product websites.\n- [ ] Verify current pricing, API, terms, privacy and Nepal availability.\n- [ ] Reproduce business workflows with test accounts.\n- [ ] Promote only tested, evidence-backed tools to the verified catalogue.\n\n**Final rule:** the 341 Facebook videos are the intake and learning library. Only products with current official evidence and reproducible tests can become recommended production tools.\n\n## 8. How to judge a video before copying it
+Use the Facebook Page / Video Creator names and original Facebook video links from the supplied workbook. This project does not substitute YouTube channels. Each record should preserve the creator/page name, original Facebook URL, detected tool/agent, video demonstration summary, source date and original assessment.
+
+The interactive HTML visual guide is available at [docs/business-ai-visual-guide.html](./business-ai-visual-guide.html). It loads the companion CSV, supports search and filtering, and includes workflow diagrams and business-use visuals.
+
+**Database coverage note:** the current CSV has 286 data records, not all 341. Re-import the remaining 55 source records from the original workbook before marking the 341-record import complete.
+
+### How to learn from each Facebook source
+
+For each Facebook source, open the original post/reel, note the Page / creator shown in the workbook, identify the product demonstrated, and compare the demonstration against the product's official website and documentation. A Facebook creator is not necessarily the software developer.
+
+## 7. How to judge a Facebook video before copying it
+
+A video is **not** a verified product or business case simply because the creator demonstrates an interface.
+
+Check these items:
+- Is the Facebook Page / creator name preserved exactly from the supplied database?
+- Does the original Facebook link open the matching post/reel?
+- What exact product and version are shown?
+- Does the official product website and documentation exist?
+- Does the official documentation support the demonstrated feature?
+- Is it free, paid, limited, trial-only or API-billed?
+- Does it work from Nepal? Test signup, payment and access separately.
+- Does it use official APIs or an unsupported workaround?
+- Does it request excessive account permissions?
+- Can the same result be reproduced with a test account and safe data?
+- Does it comply with copyright, privacy, platform terms and local law?
+
+**Red flags:** guaranteed-income claims, comment-to-DM link bait, bypassing subscriptions, copying another creator's content, scraping personal data without permission, and tools that promise access to paid models without an authorized route.
+
+## 8. Video and product attribution policy
+
+Each record must keep these identities separate:
+
+1. **Facebook Page / Video Creator:** the name supplied by the original workbook. It is source attribution, not identity verification.
+2. **Original Facebook video/post:** the supplied Facebook URL and source date.
+3. **Tool maker / developer:** provisional vendor attribution from the workbook; confirm against official website, documentation or repository.
+4. **Tool / Agent:** canonical product name. If not explicitly identified, preserve that status instead of guessing.
+5. **Video evidence:** original link, date, description and what the source says was demonstrated.
+6. **Business use case:** a proposed application, not proof that the product has passed production testing.
+
+Never combine the Facebook video creator with the tool developer. A creator reviewing a product is not its maker.
+
+## 9. Recommended first 10 business pilots
+
+| Priority | Pilot | Example result to measure |
+|---:|---|---|
+| 1 | Lead capture → CRM → follow-up draft | First-response time and lead conversion |
+| 2 | Website/WhatsApp FAQ assistant | Resolution and escalation rate |
+| 3 | Appointment booking reminders | Missed appointments |
+| 4 | Invoice extraction and review queue | Processing time and extraction errors |
+| 5 | Social content repurposing | Cost/time per approved post |
+| 6 | Product catalogue description generator | Listing preparation time and correction rate |
+| 7 | Customer feedback classification | Time to identify recurring issues |
+| 8 | Document search assistant | Staff time to find correct SOP/policy |
+| 9 | Weekly sales dashboard summary | Reporting time and data accuracy |
+| 10 | Website enquiry triage | Qualified enquiry rate and handoff speed |
+
+These are suggested pilots, not claimed completed implementations.
+
+## 10. Current project status
+
+- [x] Source workbook contains 341 STILL USEFUL Facebook source records.
+- [x] Current companion CSV contains 286 extracted records; 55 still need re-import.
+- [x] Available rows preserve Facebook Page / Video Creator names, source descriptions, Facebook links, dates and original assessments.
+- [x] Business-use tags and proposed applications are included in the available companion records.
+- [x] Database-driven HTML visual guide created.
+- [ ] Re-import the remaining 55 records from the original workbook.
+- [ ] Verify each original Facebook Page and direct video playback.
+- [ ] Independently verify tool-maker attributions and product websites.
+- [ ] Verify current pricing, API, terms, privacy and Nepal availability.
+- [ ] Reproduce business workflows with test accounts.
+- [ ] Promote only tested, evidence-backed tools to the verified catalogue.
+
+**Final rule:** the 341 Facebook videos are the intake and learning library. Only products with current official evidence and reproducible tests can become recommended production tools.
+
+## 8. How to judge a video before copying it
 
 A video is **not** a verified product or business case simply because the creator demonstrates an interface.
 
