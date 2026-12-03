@@ -180,3 +180,17 @@ All six candidates remain `partially verified`. Official product/documentation p
 - [ ] Searchable dashboard and automated ingestion deployed.
 
 **Conclusion:** The source intake import is complete. The AI Tools & Agents catalogue is now populated with six evidence-backed preliminary records, but the full 341-source audit, product-level deduplication, Nepal access testing and hands-on verification are still in progress.
+
+## 8. Repository integrity validation
+
+A connector-side validation pass re-fetched the committed GitHub files and checked:
+- Five source batches contain 69, 69, 69, 69 and 65 rows respectively (341 total).
+- All 341 source IDs are unique.
+- All 341 original source URLs are unique and non-empty.
+- All 341 imported source rows retain \`STILL_USEFUL_IMPORTED\` and \`NOT_VERIFIED\`.
+- Two assessment maps contain 171 and 170 rows (341 total), with unique IDs matching the source intake.
+- Assessment distribution matches the original workbook: 70 high-potential, 214 medium, 47 low/medium promotional, 10 exclude/risk.
+- \`tools.csv\` contains six records, 30 columns, valid JSON arrays and allowed enum values.
+- No preliminary candidate was promoted to \`verified\`.
+
+An executable validator and a GitHub Actions workflow were added. The connector returned no workflow run for the workflow commit, so CI execution is **not confirmed**; the structural checks above were performed directly against the committed files.
