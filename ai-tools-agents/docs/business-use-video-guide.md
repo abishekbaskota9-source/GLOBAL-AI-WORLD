@@ -9,7 +9,7 @@
 
 This guide is designed for small businesses, agencies, retailers, education consultancies, restaurants, service providers and growing companies. It explains what to automate, which tool category to use, what a working implementation looks like, what to measure, and which learning channels provide practical demonstrations.
 
-The companion file \`data/video_business_guide.csv\` contains all 341 source records previously marked \`STILL USEFUL\`, enriched with:
+The companion file data/video_business_guide.csv currently contains 286 extracted source records from the 341-record STILL USEFUL set. The remaining 55 records must be re-imported from the original workbook before claiming full coverage. The available rows retain:
 - tool or agent detected in the source;
 - original video description;
 - Facebook page/account name attributed as the video creator;
@@ -182,55 +182,9 @@ This is a reference architecture, not a claim that every service is free or avai
 9. Document SOPs and rollback steps.
 10. Only then move to production.
 
-## 6. Video learning channels — what each is useful for
+## 6. Facebook Page and original video learning index\n\nUse the Facebook Page / Video Creator names and original Facebook video links from the supplied workbook. This project does not substitute YouTube channels. Each record should preserve the creator/page name, original Facebook URL, detected tool/agent, video demonstration summary, source date and original assessment.\n\nThe interactive HTML visual guide is available at [docs/business-ai-visual-guide.html](./business-ai-visual-guide.html). It loads the companion CSV, supports search and filtering, and includes workflow diagrams and business-use visuals.\n\n**Database coverage note:** the current CSV has 286 data records, not all 341. Re-import the remaining 55 source records from the original workbook before marking the 341-record import complete.\n\n### How to learn from each Facebook source
 
-### Official / primary-source channels
-
-| Channel | What it teaches | Best use |
-|---|---|---|
-| [n8n](https://www.youtube.com/@n8n-io) | Workflow automation, agents, integrations, human review, production operations | Build and operate business workflows |
-| [OpenAI](https://www.youtube.com/@OpenAI) | Product demos, models, API and agent concepts | Understand official OpenAI features |
-| [LangChain](https://www.youtube.com/@LangChain) | LangGraph, RAG, agent orchestration and evaluation | Developer-level agent systems |
-| [CrewAI](https://www.youtube.com/@crewAIInc) | Multi-agent framework tutorials and demos | Build role-based agent teams |
-| [DeepLearning.AI](https://www.youtube.com/@Deeplearningai) | Structured AI/LLM/agent education | Learn fundamentals before implementation |
-| [Microsoft Developer](https://www.youtube.com/@MicrosoftDeveloper) | Azure, developer tools, copilots and agent engineering | Enterprise software and Microsoft stack |
-| [Google Cloud Tech](https://www.youtube.com/@googlecloudtech) | Gemini, cloud AI, deployment and enterprise use cases | Google ecosystem and production deployment |
-
-### Independent practical educators
-
-| Creator / channel | What the videos are useful for | Level |
-|---|---|---|
-| [Nate Herk](https://www.youtube.com/@NateHerk) | n8n agents, client automation, APIs, MCP, self-hosting and business automation builds | Beginner → advanced |
-| [Kevin Stratvert](https://www.youtube.com/@KevinStratvert) | Clear step-by-step productivity and no-code tutorials | Beginner |
-| [Nick Saraev](https://www.youtube.com/@nicksaraev) | Automation systems and AI agency/business workflows | Beginner → intermediate |
-| [Cole Medin](https://www.youtube.com/@ColeMedin) | RAG, agent systems and implementation tutorials | Intermediate |
-| [Sam Witteveen](https://www.youtube.com/@samwitteveenai) | LLM application development, CrewAI and agent frameworks | Intermediate |
-| [AI Jason](https://www.youtube.com/@AIJasonZ) | Practical AI agents and developer workflows | Intermediate |
-| [Codebasics](https://www.youtube.com/@codebasics) | Data, AI and business-oriented technical learning | Beginner → intermediate |
-
-Channel links are discovery starting points. Check that the channel is the creator's authentic account and check video date/version before using a tutorial.
-
-## 7. Two specific practical videos to start with
-
-### Video 1 — Kevin Stratvert: Build your first n8n AI agent
-
-- Video: [n8n Tutorial for Beginners — Build Your First Free AI Agent](https://www.youtube.com/watch?v=dpoMEcXjVH8)
-- Creator/channel: Kevin Stratvert
-- Published: 29 July 2025
-- Demonstrates: n8n local setup using Docker, AI agent creation, overdue invoice retrieval from QuickBooks, drafting payment reminders, testing and human approval via Discord.
-- Business lesson: automate invoice follow-up drafts, but retain approval before sending.
-- Important: the video's description calls the tutorial free; model/API and third-party service costs may still apply. Recheck current versions and pricing.
-
-### Video 2 — Nate Herk: Build and sell n8n AI agents
-
-- Video: [Build & Sell n8n AI Agents (8+ Hour Course, No Code)](https://www.youtube.com/watch?v=Ey18PDiaAYI)
-- Creator/channel: Nate Herk | AI Automation
-- Published: 23 May 2025
-- Demonstrates: n8n foundations, webhooks, APIs, RAG, customer support, content creation, invoice processing, agent memory, multi-agent systems, MCP, self-hosting, error handling and human approval.
-- Business lesson: learn the workflow patterns, then build a narrowly scoped solution for a real customer problem.
-- Important: course duration and included templates do not mean every linked service or API is free.
-
-## 8. How to judge a video before copying it
+For each Facebook source, open the original post/reel, note the Page / creator shown in the workbook, identify the product demonstrated, and compare the demonstration against the product's official website and documentation. A Facebook creator is not necessarily the software developer.\n\n## 7. How to judge a Facebook video before copying it\n\nA video is **not** a verified product or business case simply because the creator demonstrates an interface.\n\nCheck these items:\n- Is the Facebook Page / creator name preserved exactly from the supplied database?\n- Does the original Facebook link open the matching post/reel?\n- What exact product and version are shown?\n- Does the official product website and documentation exist?\n- Does the official documentation support the demonstrated feature?\n- Is it free, paid, limited, trial-only or API-billed?\n- Does it work from Nepal? Test signup, payment and access separately.\n- Does it use official APIs or an unsupported workaround?\n- Does it request excessive account permissions?\n- Can the same result be reproduced with a test account and safe data?\n- Does it comply with copyright, privacy, platform terms and local law?\n\n**Red flags:** guaranteed-income claims, comment-to-DM link bait, bypassing subscriptions, copying another creator's content, scraping personal data without permission, and tools that promise access to paid models without an authorized route.\n\n## 8. Video and product attribution policy\n\nEach record must keep these identities separate:\n\n1. **Facebook Page / Video Creator:** the name supplied by the original workbook. It is source attribution, not identity verification.\n2. **Original Facebook video/post:** the supplied Facebook URL and source date.\n3. **Tool maker / developer:** provisional vendor attribution from the workbook; confirm against official website, documentation or repository.\n4. **Tool / Agent:** canonical product name. If not explicitly identified, preserve that status instead of guessing.\n5. **Video evidence:** original link, date, description and what the source says was demonstrated.\n6. **Business use case:** a proposed application, not proof that the product has passed production testing.\n\nNever combine the Facebook video creator with the tool developer. A creator reviewing a product is not its maker.\n\n## 9. Recommended first 10 business pilots\n\n| Priority | Pilot | Example result to measure |\n|---:|---|---|\n| 1 | Lead capture → CRM → follow-up draft | First-response time and lead conversion |\n| 2 | Website/WhatsApp FAQ assistant | Resolution and escalation rate |\n| 3 | Appointment booking reminders | Missed appointments |\n| 4 | Invoice extraction and review queue | Processing time and extraction errors |\n| 5 | Social content repurposing | Cost/time per approved post |\n| 6 | Product catalogue description generator | Listing preparation time and correction rate |\n| 7 | Customer feedback classification | Time to identify recurring issues |\n| 8 | Document search assistant | Staff time to find correct SOP/policy |\n| 9 | Weekly sales dashboard summary | Reporting time and data accuracy |\n| 10 | Website enquiry triage | Qualified enquiry rate and handoff speed |\n\nThese are suggested pilots, not claimed completed implementations.\n\n## 10. Current project status\n\n- [x] Source workbook contains 341 STILL USEFUL Facebook source records.\n- [x] Current companion CSV contains 286 extracted records; 55 still need re-import.\n- [x] Available rows preserve Facebook Page / Video Creator names, source descriptions, Facebook links, dates and original assessments.\n- [x] Business-use tags and proposed applications are included in the available companion records.\n- [x] Database-driven HTML visual guide created.\n- [ ] Re-import the remaining 55 records from the original workbook.\n- [ ] Verify each original Facebook Page and direct video playback.\n- [ ] Independently verify tool-maker attributions and product websites.\n- [ ] Verify current pricing, API, terms, privacy and Nepal availability.\n- [ ] Reproduce business workflows with test accounts.\n- [ ] Promote only tested, evidence-backed tools to the verified catalogue.\n\n**Final rule:** the 341 Facebook videos are the intake and learning library. Only products with current official evidence and reproducible tests can become recommended production tools.\n\n## 8. How to judge a video before copying it
 
 A video is **not** a verified product or business case simply because the creator demonstrates an interface.
 
