@@ -9,3 +9,4 @@
 - Verified 341 unique source IDs and 341 unique original source URLs across the imported batches.
 
 - Added source-assessment maps preserving the original practical assessment for all 341 imported source IDs.
+- Added a standard-library Python validator and GitHub Actions workflow for source intake and catalogue integrity checks; CI execution remains unconfirmed.
