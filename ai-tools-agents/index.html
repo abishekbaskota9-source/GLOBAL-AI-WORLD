@@ -94,7 +94,7 @@ function linkifyToolSites(value){
   part=part.trim();
   const pos=part.indexOf('http://')>=0?part.indexOf('http://'):part.indexOf('https://');
   if(pos<0)return '<span>'+esc(part)+'</span>';
-  const label=part.slice(0,pos).replace(/[:\\s]+$/,'').trim()||part.slice(pos);
+  const label=part.slice(0,pos).trim().replace(/:$/,'').trim()||part.slice(pos);
   const url=part.slice(pos).trim().replace(/[),.;]+$/,'');
   let parsed;try{parsed=new URL(url)}catch(e){return esc(part)}
   if(parsed.protocol!=='http:'&&parsed.protocol!=='https:')return esc(part);
