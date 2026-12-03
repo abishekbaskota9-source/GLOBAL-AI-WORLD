@@ -1,7 +1,12 @@
 source_id,source_name,source_status,source_record_ref,official_url,documentation_url,reason_for_inclusion,review_status,review_notes,last_checked
-candidate-001,n8n,candidate_unverified,,,,AI workflow automation platform candidate,pending,,
-candidate-002,CrewAI,candidate_unverified,,,,Multi-agent framework candidate,pending,,
-candidate-003,OpenAI Agents SDK,candidate_unverified,,,,Official agent SDK candidate,pending,,
-candidate-004,Dify,candidate_unverified,,,,LLM application and agent workflow platform candidate,pending,,
-candidate-005,LangGraph,candidate_unverified,,,,Agent orchestration framework candidate,pending,,
-candidate-006,Relevance AI,candidate_unverified,,,,AI agent and workflow platform candidate,pending,,
+intake-batch-001,Still_Useful source batch 1 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-001.csv,,,,imported,"69 source records; all are source leads, not verified tools",2026-12-03
+intake-batch-002,Still_Useful source batch 2 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-002.csv,,,,imported,"69 source records; all are source leads, not verified tools",2026-12-03
+intake-batch-003,Still_Useful source batch 3 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-003.csv,,,,imported,"69 source records; all are source leads, not verified tools",2026-12-03
+intake-batch-004,Still_Useful source batch 4 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-004.csv,,,,imported,"69 source records; all are source leads, not verified tools",2026-12-03
+intake-batch-005,Still_Useful source batch 5 of 5,source_batch_imported,ai-tools-agents/data/source-intake/source-queue-005.csv,,,,imported,"65 source records; all are source leads, not verified tools",2026-12-03
+candidate-001,n8n,candidate_unverified,,,,AI workflow automation platform candidate,pending,"Official research started; not marked verified",2026-12-03
+candidate-002,CrewAI,candidate_unverified,,,,Multi-agent framework candidate,pending,"Official research started; not marked verified",2026-12-03
+candidate-003,OpenAI Agents SDK,candidate_unverified,,,,Official agent SDK candidate,pending,"Official research started; not marked verified",2026-12-03
+candidate-004,Dify,candidate_unverified,,,,LLM application and agent workflow platform candidate,pending,"Official research started; not marked verified",2026-12-03
+candidate-005,LangGraph,candidate_unverified,,,,Agent orchestration framework candidate,pending,"Official research started; not marked verified",2026-12-03
+candidate-006,Relevance AI,candidate_unverified,,,,AI agent and workflow platform candidate,pending,"Official research started; not marked verified",2026-12-03
