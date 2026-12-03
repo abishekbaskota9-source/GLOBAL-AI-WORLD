@@ -1,0 +1,70 @@
+source_id,source_index,detected_tool,tool_type,original_url,source_date,source_status,verification_status
+src-0001,1,"scholarships.com, Scholarships.com",Education / Learning,https://www.facebook.com/share/r/14nd3iexCCV/,2026-09-10,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0009,9,OSIRIS,Web / Coding / App building,https://www.facebook.com/share/r/1Dc5Tf49E1/,2026-09-09,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0011,11,Google Publisher Center,Other / Needs review,https://www.facebook.com/share/v/19LLCEzDe3/,2026-08-25,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0012,12,Google Flow,Media / Video / Audio,https://www.facebook.com/share/r/18EzqRjDHz/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0017,17,pwn.college,Media / Video / Audio,https://www.facebook.com/share/r/1HZ5RHq1LR/,2026-09-07,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0021,21,"ChatGPT, Claude",Education / Learning,https://www.facebook.com/share/p/1RLKxiiWpv/,2026-09-09,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0022,22,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/r/1PwaXTmHHz/,2026-08-23,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0023,23,Not explicitly identified,Web / Coding / App building,https://www.facebook.com/share/r/1DnCv7YTZ2/,2026-09-09,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0026,26,Not explicitly identified,Web / Coding / App building,https://www.facebook.com/share/r/19amTS4BAQ/,2026-09-08,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0027,27,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/r/1DoE8UnXPC/,2026-09-08,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0031,31,Not explicitly identified,Business / Productivity,https://www.facebook.com/share/1BxurzuEjx/,2026-09-05,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0033,33,CapCut,Media / Video / Audio,https://www.facebook.com/share/v/1DmkGxpaZm/,2026-09-02,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0035,35,"Claude Code, Claude",Education / Learning,https://www.facebook.com/share/1Bz14REncb/,2026-09-07,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0039,39,NotebookLM,Media / Video / Audio,https://www.facebook.com/share/r/1Hmn1a4EDv/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0040,40,Google Flow,Media / Video / Audio,https://www.facebook.com/share/r/1Dfcf459Wf/,2026-08-09,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0042,42,"Google Gemini, NotebookLM, Gemini",Media / Video / Audio,https://www.facebook.com/share/r/1DAdrxL2VN/,2026-09-04,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0044,44,ChatGPT,Media / Video / Audio,https://www.facebook.com/share/r/18Hg61uzPv/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0047,47,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/v/18KUesJ8Ta/,2026-09-05,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0050,50,"OpenCut, CapCut",Media / Video / Audio,https://www.facebook.com/share/r/1Cc3WtZMUp/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0051,51,Not explicitly identified,Web / Coding / App building,https://www.facebook.com/share/r/19UDnrbDd5/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0052,52,Not explicitly identified,Other / Needs review,https://www.facebook.com/share/v/192FSd6QPY/,2026-08-17,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0053,53,Not explicitly identified,Automation / Workflow,https://www.facebook.com/share/1Dc4iqwVx1/,2026-09-06,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0055,55,Not explicitly identified,Education / Learning,https://www.facebook.com/share/r/1JtdcfQAJm/,2026-09-07,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0058,58,Adobe Express,Media / Video / Audio,https://www.facebook.com/share/r/1EMazzbmTf/,2026-08-12,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0060,60,Claude,Business / Productivity,https://www.facebook.com/share/p/1BBcC1UKYY/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0061,61,NotebookLM,Media / Video / Audio,https://www.facebook.com/share/p/1DiDXtT4KR/,2026-09-01,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0063,63,"TabbyAI, Claude",Other / Needs review,https://www.facebook.com/reel/1604755014484729/?mibextid=FcsR0n,2026-09-05,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0069,69,"PromptCowboy, Poe",Media / Video / Audio,https://www.facebook.com/share/r/19JPx3jYKy/,2026-08-20,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0070,70,"Pinokio, Wan2GP",Media / Video / Audio,https://www.facebook.com/share/r/19cLn4MZSX/,2026-08-27,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0071,71,Fliki,Media / Video / Audio,https://www.facebook.com/share/v/1CJEmPDz7a/,2026-09-02,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0073,73,ChatGPT,Other / Needs review,https://www.facebook.com/share/r/1QEixb9JiJ/,2026-09-02,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0076,76,ChatGPT,Education / Learning,https://www.facebook.com/share/p/1PqfdV4SB5/,2026-09-03,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0079,79,"Arcads AI, ChatGPT, Arcads",Other / Needs review,https://www.facebook.com/share/r/1MLzpVkwN6/,2026-08-30,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0081,81,"Real Motion AI, Real Motion",Automation / Workflow,https://www.facebook.com/share/v/19jkKNEtQh/,2026-08-21,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0082,82,ChatGPT,Education / Learning,https://www.facebook.com/share/1EDo1YBmgA/,2026-08-17,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0083,83,Not explicitly identified,Education / Learning,https://www.facebook.com/share/p/1FPwkjXfMn/,2026-08-29,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0084,84,Not explicitly identified,Other / Needs review,https://www.facebook.com/share/p/19LVHwHxg1/,2026-08-29,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0091,91,Not explicitly identified,Education / Learning,https://www.facebook.com/share/1C568Z7ZCw/,2026-08-26,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0092,92,ChatGPT,Education / Learning,https://www.facebook.com/share/r/195v8tsxbF/,2026-08-25,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0096,96,Claude,Education / Learning,https://www.facebook.com/share/1C8WuucshR/,2026-08-23,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0098,98,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/reel/863149869896408/?mibextid=FcsR0n,2026-07-16,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0100,100,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/v/1KWzBED7iT/,2026-08-24,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0102,102,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/r/1EHEtHgbaz/,2026-08-25,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0105,105,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/v/1ByTHxfWT6/,2026-08-22,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0106,106,"TransitionalHooks, MyInstants, Pixabay",Media / Video / Audio,https://www.facebook.com/share/r/14mqcBnnZ8F/,2026-08-16,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0108,108,Not explicitly identified,Research / Data,https://www.facebook.com/share/r/1Hp757rtnR/,2026-08-11,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0109,109,CapCut,Other / Needs review,https://www.facebook.com/share/v/1F8NsF8vjJ/,2026-08-20,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0117,117,"Arcads.ai, Arcads",Media / Video / Audio,https://www.facebook.com/share/r/19PEJGVgKe/,2026-08-19,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0123,123,CapCut,Other / Needs review,https://www.facebook.com/share/r/19PrA1aHfy/,2026-07-17,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0129,129,"Black Forest Labs, FLUX 3, FLUX",Media / Video / Audio,https://www.facebook.com/share/r/14izquykHeB/,2026-08-16,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0137,137,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/r/1CDSwWMwMz/,2026-08-20,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0141,141,"Claude Code, Claude",Media / Video / Audio,https://www.facebook.com/share/r/1Kz6m7hLqM/,2026-08-14,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0143,143,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/r/1Je1HFhtee/,2026-08-09,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0149,149,Not explicitly identified,AI Agent / Agent workflow,https://www.facebook.com/share/r/19WyKT1Aa8/,2026-06-18,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0165,165,Not explicitly identified,Education / Learning,https://www.facebook.com/share/v/1DEVCrCzHY/,2026-08-18,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0167,167,Not explicitly identified,Web / Coding / App building,https://www.facebook.com/share/v/1RhBmUw1k6/,2026-08-18,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0168,168,Not explicitly identified,Web / Coding / App building,https://www.facebook.com/share/r/1DzDMZ1Y9R/,2026-08-18,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0169,169,Not explicitly identified,Education / Learning,https://www.facebook.com/share/r/19geaZjMvG/,2026-08-12,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0170,170,Not explicitly identified,Automation / Workflow,https://www.facebook.com/reel/1574757420971402/?mibextid=lOxBnQ,2026-08-16,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0172,172,Canva,Other / Needs review,https://www.facebook.com/share/1HezAEER8d/,2026-08-17,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0173,173,Not explicitly identified,Other / Needs review,https://www.facebook.com/share/r/1Jz7bbwsPv/,2026-08-17,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0174,174,Claude,Web / Coding / App building,https://www.facebook.com/share/r/19MvXQHMdA/,2026-08-15,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0181,181,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/reel/1535096921205825/?mibextid=FcsR0n,2026-08-13,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0182,182,Not explicitly identified,Media / Video / Audio,https://www.facebook.com/share/r/1AnHcsxo1t/,2026-08-14,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0183,183,ChatGPT,Media / Video / Audio,https://www.facebook.com/share/r/1DPWHoFiQR/,2026-08-14,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0185,185,Not explicitly identified,Web / Coding / App building,https://www.facebook.com/share/v/1aZBhkqC4Q/,2026-08-10,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0188,188,Not explicitly identified,AI Agent / Agent workflow,https://www.facebook.com/share/v/1GUy188c9e/,2026-08-14,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0189,189,DeepSeek,Other / Needs review,https://www.facebook.com/share/v/1HoathWgZk/,2026-06-29,STILL_USEFUL_IMPORTED,NOT_VERIFIED
+src-0190,190,Not explicitly identified,Education / Learning,https://www.facebook.com/share/r/1BhKKeTJ5G/,2026-08-15,STILL_USEFUL_IMPORTED,NOT_VERIFIED
