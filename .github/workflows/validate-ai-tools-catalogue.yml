@@ -1,0 +1,28 @@
+name: Validate GLOBAL AI WORLD AI Tools Catalogue
+
+on:
+  push:
+    paths:
+      - "ai-tools-agents/**"
+      - ".github/workflows/validate-ai-tools-catalogue.yml"
+  pull_request:
+    paths:
+      - "ai-tools-agents/**"
+      - ".github/workflows/validate-ai-tools-catalogue.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source intake and catalogue
+        run: python ai-tools-agents/scripts/validate_catalogue.py
