@@ -8,18 +8,18 @@
 
 ## 1. Executive summary
 
-- Located the correct project folder: \`ai-tools-agents/\` in the GLOBAL AI WORLD repository.
-- Imported all 341 records marked \`STILL USEFUL\` from \`Video_Tools_Agents_Practical_Audit_v2.xlsx\` into five source-intake CSV batches.
+- Located the correct project folder: `ai-tools-agents/` in the GLOBAL AI WORLD repository.
+- Imported all 341 records marked `STILL USEFUL` from `Video_Tools_Agents_Practical_Audit_v2.xlsx` into five source-intake CSV batches.
 - Preserved each source's original source index, detected tool name, category, Facebook source URL and source date.
-- Assigned every imported source record \`STILL_USEFUL_IMPORTED\` and \`NOT_VERIFIED\`. Importing a social-media source does not verify the tool or the claims in the post.
+- Assigned every imported source record `STILL_USEFUL_IMPORTED` and `NOT_VERIFIED`. Importing a social-media source does not verify the tool or the claims in the post.
 - Exact duplicate original video URLs in the 341 imported records: 0.
-- Added six initial product/framework records to \`data/tools.csv\`; all six are \`partially verified\`, not \`verified\`.
-- Nepal availability is explicitly \`unknown\` for five candidates. OpenAI API supported-country documentation lists Nepal; this supports API country eligibility only, not every OpenAI product or feature.
+- Added six initial product/framework records to `data/tools.csv`; all six are `partially verified`, not `verified`.
+- Nepal availability is explicitly `unknown` for five candidates. OpenAI API supported-country documentation lists Nepal; this supports API country eligibility only, not every OpenAI product or feature.
 
 ## 2. Source workbook audit
 
-Source workbook: \`Video_Tools_Agents_Practical_Audit_v2.xlsx\`  
-Source sheet: \`All_842_Reviewed\`
+Source workbook: `Video_Tools_Agents_Practical_Audit_v2.xlsx`  
+Source sheet: `All_842_Reviewed`
 
 | Source classification | Records |
 |---|---:|
@@ -61,7 +61,7 @@ Additional source checks:
 
 ### Important source-quality warning
 
-The workbook's \`STILL USEFUL\` classification is an intake label, not a safety or product-verification result. Ten records in this subset are already marked \`Exclude / risk\` by the workbook's practical assessment. They remain in the intake archive for traceability but must not be promoted into the recommended/verified catalogue without review. Some records are general websites, non-AI utilities, promotional posts or workflows that need further inspection.
+The workbook's `STILL USEFUL` classification is an intake label, not a safety or product-verification result. Ten records in this subset are already marked `Exclude / risk` by the workbook's practical assessment. They remain in the intake archive for traceability but must not be promoted into the recommended/verified catalogue without review. Some records are general websites, non-AI utilities, promotional posts or workflows that need further inspection.
 
 The supplied original links are Facebook URLs. The workbook itself states that the source author is not an authenticated YouTube channel identity and that provisional tool-maker mappings need primary-source checks.
 
@@ -71,28 +71,28 @@ The 341 source records are split into five manageable CSV files:
 
 | File | Imported records |
 |---|---:|
-| \`data/source-intake/source-queue-001.csv\` | 69 |
-| \`data/source-intake/source-queue-002.csv\` | 69 |
-| \`data/source-intake/source-queue-003.csv\` | 69 |
-| \`data/source-intake/source-queue-004.csv\` | 69 |
-| \`data/source-intake/source-queue-005.csv\` | 65 |
+| `data/source-intake/source-queue-001.csv` | 69 |
+| `data/source-intake/source-queue-002.csv` | 69 |
+| `data/source-intake/source-queue-003.csv` | 69 |
+| `data/source-intake/source-queue-004.csv` | 69 |
+| `data/source-intake/source-queue-005.csv` | 65 |
 | **Total** | **341** |
 
 Each row has:
-- \`source_id\` (stable ID derived from the original source index)
-- \`source_index\`
-- \`detected_tool\`
-- \`tool_type\`
-- \`original_url\`
-- \`source_date\`
-- \`source_status\`
-- \`verification_status\`
+- `source_id` (stable ID derived from the original source index)
+- `source_index`
+- `detected_tool`
+- `tool_type`
+- `original_url`
+- `source_date`
+- `source_status`
+- `verification_status`
 
-The \`data/source_queue.csv\` file is the intake manifest and candidate queue. \`data/tools.csv\` is the canonical product catalogue and contains only named product/framework records.
+The `data/source_queue.csv` file is the intake manifest and candidate queue. `data/tools.csv` is the canonical product catalogue and contains only named product/framework records.
 
 ## 4. Initial candidate research
 
-All six candidates remain \`partially verified\`. Official product/documentation pages were checked for product identity, core capabilities and selected pricing/API claims. No live account signup, payment test, full workflow execution or end-to-end integration test was performed.
+All six candidates remain `partially verified`. Official product/documentation pages were checked for product identity, core capabilities and selected pricing/API claims. No live account signup, payment test, full workflow execution or end-to-end integration test was performed.
 
 | Candidate | Product type | Pricing evidence | API / integration evidence | Nepal availability | Current status |
 |---|---|---|---|---|---|
@@ -118,7 +118,7 @@ All six candidates remain \`partially verified\`. Official product/documentation
 - Commercial platform pricing was not publicly confirmed in the sources reviewed.
 
 **OpenAI Agents SDK**
-- Official quickstart installs the Python package \`openai-agents\`, requires an OpenAI API key and uses \`Agent\` and \`Runner\`.
+- Official quickstart installs the Python package `openai-agents`, requires an OpenAI API key and uses `Agent` and `Runner`.
 - SDK orchestration features include tools, handoffs, guardrails and sessions.
 - Do not confuse the Agents SDK with the separately documented hosted Agents API.
 - OpenAI's API supported-country list includes Nepal. This is not a guarantee that every OpenAI product, payment method or feature is available in Nepal.
@@ -148,8 +148,8 @@ All six candidates remain \`partially verified\`. Official product/documentation
 - A working homepage is not proof of every advertised feature.
 - A free web-app plan does not imply a free API.
 - Nepal availability is not inferred from global marketing or general website accessibility.
-- A feature is not marked \`verified\` without current supporting evidence.
-- Unknown values remain \`unknown\`; conflicts and missing evidence are documented.
+- A feature is not marked `verified` without current supporting evidence.
+- Unknown values remain `unknown`; conflicts and missing evidence are documented.
 - Product-level deduplication must use canonical product identity and official domain, not just source URL.
 
 ## 6. Remaining work
