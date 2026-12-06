@@ -1,0 +1,23 @@
+name: Test ARENA Internet Archive Connector
+
+on:
+  push:
+    paths:
+      - "arena_internet_archive/**"
+      - ".github/workflows/test-arena-internet-archive.yml"
+  pull_request:
+    paths:
+      - "arena_internet_archive/**"
+      - ".github/workflows/test-arena-internet-archive.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run connector unit tests
+        run: python -m unittest discover -s arena_internet_archive/tests -v
